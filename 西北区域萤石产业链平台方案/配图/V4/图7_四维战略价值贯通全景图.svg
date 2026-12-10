@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" xml:lang="zh-CN">
+  <defs>
+    <marker id="arr7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#24528a"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .hd { font-size: 16px; font-weight: 700; fill: #ffffff; }
+      .sub { font-size: 12px; fill: #dce7f5; }
+      .bt { font-size: 13.5px; font-weight: 700; fill: #163a6b; }
+      .bd { font-size: 12px; fill: #3c506b; }
+      .gold-bt { font-size: 13.5px; font-weight: 700; fill: #634419; }
+      .gold-bd { font-size: 12px; fill: #6b5539; }
+      .bot-hd { font-size: 16.5px; font-weight: 700; fill: #ffffff; }
+      .bot-t { font-size: 13.5px; font-weight: 700; fill: #0f2c59; }
+      .bot-d { font-size: 12.2px; fill: #334a66; }
+    </style>
+  </defs>
+  <rect width="1280" height="470" fill="#ffffff"/>
+
+  <!-- Top Row: 3 Perspectives -->
+  <!-- Pillar 1: Industry Chain Status Height -->
+  <rect x="20" y="14" width="396" height="270" rx="11" fill="#f4f7fb" stroke="#b8c9de" stroke-width="1.5"/>
+  <path d="M31 14 H405 Q416 14 416 25 V68 H20 V25 Q20 14 31 14Z" fill="#0f2c59"/>
+  <text x="218" y="40" text-anchor="middle" class="hd">一、站在萤石—氟化工产业现状高度</text>
+  <text x="218" y="59" text-anchor="middle" class="sub">打破零散无序与数据断点，重塑链条协同底座</text>
+
+  <rect x="36" y="82" width="364" height="58" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="50" y="104" class="bt">弥合数字化鸿沟，统一质量与计量口径</text>
+  <text x="50" y="126" class="bd">拉平上下游信息水位，打通矿选至终端数据链</text>
+
+  <rect x="36" y="150" width="364" height="58" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="50" y="172" class="bt">资源与区位优化配置，提升全链运转效率</text>
+  <text x="50" y="194" class="bd">依托辐射半径中转集散，消除重复运力与损耗</text>
+
+  <rect x="36" y="218" width="364" height="54" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="50" y="239" class="bt">树立真实贸易“四流一致”行业规范秩序</text>
+  <text x="50" y="259" class="bd">从零散博弈转向标准透明、可核验的产业协同</text>
+
+  <!-- Pillar 2: Fluorochemical Enterprises & Production Plans -->
+  <rect x="442" y="14" width="396" height="270" rx="11" fill="#edf3fa" stroke="#163a6b" stroke-width="1.8"/>
+  <path d="M453 14 H827 Q838 14 838 25 V68 H442 V25 Q442 14 453 14Z" fill="#163a6b"/>
+  <text x="640" y="40" text-anchor="middle" class="hd">二、为氟化工企业及生产计划带来什么</text>
+  <text x="640" y="59" text-anchor="middle" class="sub">紧扣连续排产稳链、入出库质控与审计留痕</text>
+
+  <rect x="458" y="82" width="364" height="58" rx="7" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="472" y="104" class="bt">生产计划可预期：产能、在途与排产精准咬合</text>
+  <text x="472" y="126" class="bd">三层核实资源 + 前置蓄水，提前识别交付缺口</text>
+
+  <rect x="458" y="150" width="364" height="58" rx="7" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="472" y="172" class="bt">用料质量稳可控：两道把关 + 全维质量统计</text>
+  <text x="472" y="194" class="bd">单批货实时增减可查，严防混批与指标波动</text>
+
+  <rect x="458" y="218" width="364" height="54" rx="7" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="472" y="239" class="bt">采购降本且合规：干吨比选、合格先结与留痕</text>
+  <text x="472" y="259" class="bd">识别同源依赖，保留完整可穿透的审计证据链</text>
+
+  <!-- Pillar 3: Upstream Mines, Plants & Service Partners -->
+  <rect x="864" y="14" width="396" height="270" rx="11" fill="#faf8f3" stroke="#d4c3a3" stroke-width="1.6"/>
+  <path d="M875 14 H1249 Q1260 14 1260 25 V68 H864 V25 Q864 14 875 14Z" fill="#7a5622"/>
+  <text x="1062" y="40" text-anchor="middle" class="hd">三、为上游矿选及周边协作者带来什么</text>
+  <text x="1062" y="59" text-anchor="middle" class="sub">让矿企、选厂、贸易及运仓检各方各获其利</text>
+
+  <rect x="880" y="82" width="364" height="58" rx="7" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="894" y="104" class="gold-bt">矿山与选厂：稳定销路、以质获单、加速回款</text>
+  <text x="894" y="126" class="gold-bd">直连下游需求，凭试样与设备产能获长协复购</text>
+
+  <rect x="880" y="150" width="364" height="58" rx="7" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="894" y="172" class="gold-bt">贸易商：合规多源统筹、电子仓单盘活库存</text>
+  <text x="894" y="194" class="gold-bd">隔离保护商业隐私，凭四流记录对接低成本融资</text>
+
+  <rect x="880" y="218" width="364" height="54" rx="7" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="894" y="239" class="gold-bt">运仓检服务方：回程降空驶、标准交收、增公信</text>
+  <text x="894" y="259" class="gold-bd">仓库升级实时监管仓，检测绑定批次获稳定增量</text>
+
+  <!-- Convergence Arrows down to Bottom Synthesis Banner -->
+  <path d="M218 286 V314" fill="none" stroke="#24528a" stroke-width="2" marker-end="url(#arr7)"/>
+  <path d="M640 286 V314" fill="none" stroke="#24528a" stroke-width="2" marker-end="url(#arr7)"/>
+  <path d="M1062 286 V314" fill="none" stroke="#24528a" stroke-width="2" marker-end="url(#arr7)"/>
+
+  <!-- Bottom Row: Synthesis for Gansu Local & Government -->
+  <rect x="20" y="318" width="1240" height="138" rx="12" fill="#e6eef7" stroke="#163a6b" stroke-width="1.8"/>
+  <path d="M31 318 H1249 Q1260 318 1260 329 V358 H20 V329 Q20 318 31 318Z" fill="#0f2c59"/>
+  <text x="640" y="344" text-anchor="middle" class="bot-hd">四、生态贯通的最终落脚点：为甘肃本地发展与地方政府带来什么</text>
+
+  <rect x="38" y="370" width="592" height="72" rx="8" fill="#ffffff" stroke="#bfd0e4"/>
+  <text x="54" y="394" class="bot-t">为甘肃本地产业带来什么（把资源优势留在本地转化为产业优势）</text>
+  <text x="54" y="416" class="bot-d">推动零散初级矿产就近选矿深加工，集聚规范仓储、绿色物流与专业检测配套；</text>
+  <text x="54" y="434" class="bot-d">沉淀本地真实交易额与加工产值，助力甘肃打造辐射西北的萤石—氟化工集散枢纽。</text>
+
+  <rect x="650" y="370" width="592" height="72" rx="8" fill="#ffffff" stroke="#bfd0e4"/>
+  <text x="666" y="394" class="bot-t">为地方政府与园区带来什么（授权脱敏视图支撑精准治理与保供安全）</text>
+  <text x="666" y="416" class="bot-d">告别滞后人工填报，实时掌握区域储量、选厂产能利用率、流向与库存缓冲态势；</text>
+  <text x="666" y="434" class="bot-d">筑牢资源保供安全、绿色环保与合规税收底盘，服务园区精准延链补链与产业招商。</text>
+</svg>

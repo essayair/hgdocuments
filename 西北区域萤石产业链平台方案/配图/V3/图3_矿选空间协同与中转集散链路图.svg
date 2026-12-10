@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" xml:lang="zh-CN">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#24528a"/>
+    </marker>
+    <marker id="arr3-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a6b25"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .hd { font-size: 16.5px; font-weight: 700; fill: #ffffff; }
+      .ct { font-size: 14px; font-weight: 700; fill: #163a6b; }
+      .cd { font-size: 12.5px; fill: #3c506b; }
+      .lbl { font-size: 12px; font-weight: 700; fill: #24528a; }
+      .gold-t { font-size: 14px; font-weight: 700; fill: #634419; }
+      .gold-d { font-size: 12.5px; fill: #6b5539; }
+      .foot-t { font-size: 13.5px; font-weight: 700; fill: #0f2c59; }
+    </style>
+  </defs>
+  <rect width="1280" height="390" fill="#ffffff"/>
+
+  <!-- Stage 1: Mines -->
+  <rect x="20" y="16" width="248" height="292" rx="11" fill="#f4f7fb" stroke="#b8c9de" stroke-width="1.5"/>
+  <path d="M31 16 H257 Q268 16 268 27 V58 H20 V27 Q20 16 31 16Z" fill="#0f2c59"/>
+  <text x="144" y="43" text-anchor="middle" class="hd">一、上游矿山资源</text>
+  <rect x="34" y="72" width="220" height="70" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="48" y="96" class="ct">地理位置与运输半径</text>
+  <text x="48" y="119" class="cd">矿区坐标、至选厂及园区运距</text>
+  <rect x="34" y="152" width="220" height="70" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="48" y="176" class="ct">储量与采矿产能</text>
+  <text x="48" y="199" class="cd">核定产能、实际出矿量与余量</text>
+  <rect x="34" y="232" width="220" height="62" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="48" y="255" class="ct">原矿品位与开工状态</text>
+  <text x="48" y="277" class="cd">块矿/统矿品位结构与排产窗口</text>
+
+  <path d="M270 162 H308" fill="none" stroke="#24528a" stroke-width="2.2" marker-end="url(#arr3)"/>
+  <text x="289" y="148" text-anchor="middle" class="lbl">就近</text>
+  <text x="289" y="182" text-anchor="middle" class="lbl">选矿</text>
+
+  <!-- Stage 2: Processing Plants -->
+  <rect x="312" y="16" width="256" height="292" rx="11" fill="#f4f7fb" stroke="#b8c9de" stroke-width="1.5"/>
+  <path d="M323 16 H557 Q568 16 568 27 V58 H312 V27 Q312 16 323 16Z" fill="#163a6b"/>
+  <text x="440" y="43" text-anchor="middle" class="hd">二、选矿加工节点</text>
+  <rect x="326" y="72" width="228" height="70" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="340" y="96" class="ct">选厂位置与接矿条件</text>
+  <text x="340" y="119" class="cd">所处位置、可接原矿品位与半径</text>
+  <rect x="326" y="152" width="228" height="70" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="340" y="176" class="ct">设备工艺与加工产能</text>
+  <text x="340" y="199" class="cd">浮选/重选设备能力、负荷与产率</text>
+  <rect x="326" y="232" width="228" height="62" rx="7" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="340" y="255" class="ct">精粉实际产量与余量</text>
+  <text x="340" y="277" class="cd">当期精粉产量、可售余量与试样</text>
+
+  <path d="M570 162 H614" fill="none" stroke="#9a6b25" stroke-width="2.2" marker-end="url(#arr3-g)"/>
+  <text x="592" y="148" text-anchor="middle" class="lbl">集并</text>
+  <text x="592" y="182" text-anchor="middle" class="lbl">中转</text>
+
+  <!-- Stage 3: Radiation Radius Hub / Transshipment -->
+  <rect x="618" y="16" width="320" height="292" rx="11" fill="#faf8f3" stroke="#d4c3a3" stroke-width="1.8"/>
+  <path d="M629 16 H927 Q938 16 938 27 V58 H618 V27 Q618 16 629 16Z" fill="#7a5622"/>
+  <text x="778" y="43" text-anchor="middle" class="hd">三、辐射半径中转与集散枢纽</text>
+  <rect x="634" y="72" width="288" height="70" rx="7" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="648" y="96" class="gold-t">方圆辐射圈统筹布点</text>
+  <text x="648" y="119" class="gold-d">围绕产区与园区辐射半径优选交收中转点</text>
+  <rect x="634" y="152" width="288" height="70" rx="7" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="648" y="176" class="gold-t">零散产能集并 · 错峰蓄水</text>
+  <text x="648" y="199" class="gold-d">汇聚周边多矿选零散余量，入出库把关</text>
+  <rect x="634" y="232" width="288" height="62" rx="7" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="648" y="255" class="gold-t">直发与中转同口径比选</text>
+  <text x="648" y="277" class="gold-d">叠加短驳仓储与干线回程，测算最优路径</text>
+
+  <path d="M940 162 H982" fill="none" stroke="#24528a" stroke-width="2.2" marker-end="url(#arr3)"/>
+  <text x="961" y="148" text-anchor="middle" class="lbl">规模</text>
+  <text x="961" y="182" text-anchor="middle" class="lbl">配送</text>
+
+  <!-- Stage 4: Aggregated Regional Demand -->
+  <rect x="986" y="16" width="274" height="292" rx="11" fill="#edf3fa" stroke="#163a6b" stroke-width="2"/>
+  <path d="M997 16 H1249 Q1260 16 1260 27 V58 H986 V27 Q986 16 997 16Z" fill="#0f2c59"/>
+  <text x="1123" y="43" text-anchor="middle" class="hd">四、周边集成需求与效益</text>
+  <rect x="1002" y="72" width="242" height="70" rx="7" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="1016" y="96" class="ct">核心用料基地连续保供</text>
+  <text x="1016" y="119" class="cd">匹配氟化工基地长协与补货窗口</text>
+  <rect x="1002" y="152" width="242" height="70" rx="7" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="1016" y="176" class="ct">方圆周边集成需求效益</text>
+  <text x="1016" y="199" class="cd">聚拢周边多点用料需求形成规模配载</text>
+  <rect x="1002" y="232" width="242" height="62" rx="7" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="1016" y="255" class="ct">干线 + 回程降本增效</text>
+  <text x="1016" y="277" class="cd">压降单吨长途运费与车辆空驶损耗</text>
+
+  <!-- Bottom Integration Strip -->
+  <rect x="20" y="328" width="1240" height="44" rx="8" fill="#e6eef7" stroke="#b4c6dc" stroke-width="1.3"/>
+  <text x="640" y="355" text-anchor="middle" class="foot-t">实体资源—空间半径—中转集散—集成需求紧密咬合：矿选就近加工 · 中转集并质控 · 辐射周边规模配送</text>
+</svg>

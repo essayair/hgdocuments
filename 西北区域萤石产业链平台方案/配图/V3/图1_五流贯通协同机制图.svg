@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="410" viewBox="0 0 1280 410" xml:lang="zh-CN">
+  <defs>
+    <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#24528a"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .col-hd { font-size: 17px; font-weight: 700; fill: #ffffff; }
+      .card-t { font-size: 14.5px; font-weight: 700; fill: #163a6b; }
+      .card-d { font-size: 12.5px; fill: #4a5d75; }
+      .flow-t { font-size: 14.5px; font-weight: 700; fill: #ffffff; }
+      .flow-d { font-size: 12.5px; fill: #dce7f5; }
+      .tier-t { font-size: 14px; font-weight: 700; fill: #0f2c59; }
+      .tier-d { font-size: 12px; fill: #4a5d75; }
+      .badge-t { font-size: 14px; font-weight: 700; fill: #0f2c59; }
+    </style>
+  </defs>
+  <rect width="1280" height="410" fill="#ffffff"/>
+
+  <rect x="20" y="14" width="356" height="382" rx="12" fill="#f6f8fb" stroke="#cbd8e8" stroke-width="1.5"/>
+  <path d="M32 14 H364 Q376 14 376 26 V56 H20 V26 Q20 14 32 14Z" fill="#334e6f"/>
+  <text x="198" y="41" text-anchor="middle" class="col-hd">厂墙之外 · 四类客观衔接难点</text>
+
+  <rect x="36" y="72" width="324" height="68" rx="8" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="52" y="97" class="card-t">1. 矿选产能位置与供需不透明</text>
+  <text x="52" y="121" class="card-d">矿山选厂设备产量分散，辐射半径集成效益未打通</text>
+
+  <rect x="36" y="152" width="324" height="68" rx="8" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="52" y="177" class="card-t">2. 入出库动态与质量统计缺失</text>
+  <text x="52" y="201" class="card-d">单笔货实时增减难查，入出库把关与质量数据断层</text>
+
+  <rect x="36" y="232" width="324" height="68" rx="8" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="52" y="257" class="card-t">3. 周转压力与合规审计矛盾</text>
+  <text x="52" y="281" class="card-d">上游资金紧推高隐性报价，传统贸易难证四流一致</text>
+
+  <rect x="36" y="312" width="324" height="68" rx="8" fill="#ffffff" stroke="#d5e0ec"/>
+  <text x="52" y="337" class="card-t">4. 上下游数字化水位不对称</text>
+  <text x="52" y="361" class="card-d">头部企业ERP完善，中上游仍靠人工形成数据断点</text>
+
+  <path d="M380 205 H422" fill="none" stroke="#24528a" stroke-width="2.4" marker-end="url(#arr1)"/>
+
+  <rect x="428" y="14" width="424" height="382" rx="12" fill="#edf3fa" stroke="#163a6b" stroke-width="2"/>
+  <path d="M440 14 H840 Q852 14 852 26 V56 H428 V26 Q428 14 440 14Z" fill="#0f2c59"/>
+  <text x="640" y="41" text-anchor="middle" class="col-hd">区域平台 · 五流贯通协同破局</text>
+
+  <rect x="446" y="72" width="388" height="54" rx="8" fill="#163a6b"/>
+  <text x="464" y="96" class="flow-t">信息流透明化</text>
+  <text x="580" y="96" class="flow-d">矿选设备产能位置 · 辐射半径中转集成</text>
+  <text x="464" y="116" class="flow-d">分品位行情与运距成本清晰可比，减少信息失真</text>
+
+  <rect x="446" y="136" width="388" height="54" rx="8" fill="#1b4378"/>
+  <text x="464" y="160" class="flow-t">商流标准化</text>
+  <text x="580" y="160" class="flow-d">品位水分扣杂参考 · 报价签约全版本留痕</text>
+  <text x="464" y="180" class="flow-d">明确双方责任边界与复检仲裁口径</text>
+
+  <rect x="446" y="200" width="388" height="54" rx="8" fill="#204d86"/>
+  <text x="464" y="224" class="flow-t">物流仓储可视</text>
+  <text x="580" y="224" class="flow-d">单笔货入出库实时增减 · 两道质量把关统计</text>
+  <text x="464" y="244" class="flow-d">在途轨迹、中转集并与库存货权实时可查</text>
+
+  <rect x="446" y="264" width="388" height="54" rx="8" fill="#1b4378"/>
+  <text x="464" y="288" class="flow-t">资金流可信化</text>
+  <text x="580" y="288" class="flow-d">合格先结争议复核 · 授权银行受托/仓单融资</text>
+  <text x="464" y="308" class="flow-d">真实履约凭证转化为金融机构可采信依据</text>
+
+  <rect x="446" y="328" width="388" height="54" rx="8" fill="#163a6b"/>
+  <text x="464" y="352" class="flow-t">监管流合规化</text>
+  <text x="580" y="352" class="flow-d">合同/货/资/票四流交叉印证 · 脱敏监测</text>
+  <text x="464" y="372" class="flow-d">全程审计可穿透，辅助区域保供与环保协调</text>
+
+  <path d="M856 205 H898" fill="none" stroke="#24528a" stroke-width="2.4" marker-end="url(#arr1)"/>
+
+  <rect x="904" y="14" width="356" height="382" rx="12" fill="#faf8f3" stroke="#d4c3a3" stroke-width="1.6"/>
+  <path d="M916 14 H1248 Q1260 14 1260 26 V56 H904 V26 Q904 14 916 14Z" fill="#7a5622"/>
+  <text x="1082" y="41" text-anchor="middle" class="col-hd">三层资源核实与协同成效</text>
+
+  <rect x="922" y="72" width="320" height="62" rx="8" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="938" y="96" class="tier-t">第一层：潜在矿源（资源底数）</text>
+  <text x="938" y="119" class="tier-d">矿山位置储量、选厂设备工艺与加工产能</text>
+
+  <path d="M1082 134 V149" fill="none" stroke="#9a6b25" stroke-width="1.8" marker-end="url(#arr1)"/>
+
+  <rect x="922" y="152" width="320" height="62" rx="8" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="938" y="176" class="tier-t">第二层：经核实的可交数量</text>
+  <text x="938" y="199" class="tier-d">通过试样验证且实时更新入出库增减余量</text>
+
+  <path d="M1082 214 V229" fill="none" stroke="#9a6b25" stroke-width="1.8" marker-end="url(#arr1)"/>
+
+  <rect x="922" y="232" width="320" height="62" rx="8" fill="#ffffff" stroke="#e2d5b7"/>
+  <text x="938" y="256" class="tier-t">第三层：已确认的到货计划</text>
+  <text x="938" y="279" class="tier-d">统筹辐射半径中转集并、质控放行与收货窗</text>
+
+  <rect x="922" y="312" width="154" height="30" rx="6" fill="#e5edf7" stroke="#b8c9de"/>
+  <text x="999" y="332" text-anchor="middle" class="badge-t">资源 · 看得清</text>
+  <rect x="1088" y="312" width="154" height="30" rx="6" fill="#e5edf7" stroke="#b8c9de"/>
+  <text x="1165" y="332" text-anchor="middle" class="badge-t">质量 · 把得住</text>
+  <rect x="922" y="350" width="154" height="30" rx="6" fill="#e5edf7" stroke="#b8c9de"/>
+  <text x="999" y="370" text-anchor="middle" class="badge-t">成本 · 降得下</text>
+  <rect x="1088" y="350" width="154" height="30" rx="6" fill="#e5edf7" stroke="#b8c9de"/>
+  <text x="1165" y="370" text-anchor="middle" class="badge-t">四流 · 合规稳</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" xml:lang="zh-CN">
+  <defs>
+    <marker id="arrq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#24528a"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .hd { font-size: 16px; font-weight: 700; fill: #ffffff; }
+      .sub { font-size: 13.5px; font-weight: 700; fill: #163a6b; }
+      .txt { font-size: 12.5px; fill: #334a66; }
+      .num-t { font-size: 13px; font-weight: 700; fill: #0f2c59; }
+      .bar-t { font-size: 13.5px; font-weight: 700; fill: #634419; }
+      .bar-d { font-size: 12.5px; fill: #6b5539; }
+    </style>
+  </defs>
+  <rect width="1280" height="360" fill="#ffffff"/>
+
+  <!-- Top Banner: Single Batch Traceability -->
+  <rect x="20" y="14" width="1240" height="48" rx="8" fill="#0f2c59"/>
+  <text x="640" y="44" text-anchor="middle" class="hd">每一笔货全生命周期可查（合同号 · 货物批次 · 运输车次 · 样品编号 · 仓位台账一码穿透）</text>
+
+  <!-- Gate 1: Inbound QC -->
+  <rect x="20" y="78" width="286" height="196" rx="10" fill="#f4f7fb" stroke="#b8c9de" stroke-width="1.5"/>
+  <path d="M30 78 H296 Q306 78 306 88 V118 H20 V88 Q20 78 30 78Z" fill="#163a6b"/>
+  <text x="163" y="104" text-anchor="middle" class="hd">第一关：入库质量把关与计量</text>
+  <text x="36" y="144" class="sub">逐车过磅与采样化验</text>
+  <text x="36" y="169" class="txt">• 核对矿端/入库双磅净重与水分</text>
+  <text x="36" y="193" class="txt">• 检测氟化钙品位、杂质及粒度</text>
+  <text x="36" y="217" class="txt">• 不合格品隔离/拒收/按口径扣杂</text>
+  <text x="36" y="241" class="txt">• 严防不达标货混入合格批次库位</text>
+
+  <path d="M308 176 H344" fill="none" stroke="#24528a" stroke-width="2.2" marker-end="url(#arrq)"/>
+
+  <!-- Center: Real-time Inventory Ledger -->
+  <rect x="348" y="78" width="320" height="196" rx="10" fill="#edf3fa" stroke="#163a6b" stroke-width="2"/>
+  <path d="M358 78 H658 Q668 78 668 88 V118 H348 V88 Q348 78 358 78Z" fill="#0f2c59"/>
+  <text x="508" y="104" text-anchor="middle" class="hd">中枢：入出库实时增减动态台账</text>
+
+  <rect x="364" y="132" width="138" height="58" rx="6" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="433" y="154" text-anchor="middle" class="num-t">+ 实时入库增量</text>
+  <text x="433" y="176" text-anchor="middle" class="txt">按验收净重记账</text>
+
+  <rect x="514" y="132" width="138" height="58" rx="6" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="583" y="154" text-anchor="middle" class="num-t">- 实时出库减量</text>
+  <text x="583" y="176" text-anchor="middle" class="txt">按提货指令核减</text>
+
+  <rect x="364" y="200" width="288" height="58" rx="6" fill="#ffffff" stroke="#c3d2e4"/>
+  <text x="378" y="223" class="sub">动态结存 = 可售/可提余量 + 锁定/质押量</text>
+  <text x="378" y="245" class="txt">盘点损溢、复磅差额实时平账，保持账实同步</text>
+
+  <path d="M670 176 H706" fill="none" stroke="#24528a" stroke-width="2.2" marker-end="url(#arrq)"/>
+
+  <!-- Gate 2: Outbound QC -->
+  <rect x="710" y="78" width="276" height="196" rx="10" fill="#f4f7fb" stroke="#b8c9de" stroke-width="1.5"/>
+  <path d="M720 78 H976 Q986 78 986 88 V118 H710 V88 Q710 78 720 78Z" fill="#1d467d"/>
+  <text x="848" y="104" text-anchor="middle" class="hd">第二关：出库质量把关与核验</text>
+  <text x="726" y="144" class="sub">出库复核与到厂衔接</text>
+  <text x="726" y="169" class="txt">• 按批次调取入库初检与留样档案</text>
+  <text x="726" y="193" class="txt">• 核验出库复磅重量及装车清车</text>
+  <text x="726" y="217" class="txt">• 随车附带可追溯批次质量凭证</text>
+  <text x="726" y="241" class="txt">• 保障到厂卸货指标稳定一致</text>
+
+  <path d="M988 176 H1024" fill="none" stroke="#24528a" stroke-width="2.2" marker-end="url(#arrq)"/>
+
+  <!-- Gate 3: Quality Data Statistics -->
+  <rect x="1028" y="78" width="232" height="196" rx="10" fill="#faf8f3" stroke="#d4c3a3" stroke-width="1.6"/>
+  <path d="M1038 78 H1250 Q1260 78 1260 88 V118 H1028 V88 Q1028 78 1038 78Z" fill="#7a5622"/>
+  <text x="1144" y="104" text-anchor="middle" class="hd">质量数据统计看板</text>
+  <text x="1044" y="144" class="bar-t">按矿源 / 选厂 / 仓位统计</text>
+  <text x="1044" y="169" class="bar-d">• 入出库批次初次合格率</text>
+  <text x="1044" y="193" class="bar-d">• 品位均值与波动区间</text>
+  <text x="1044" y="217" class="bar-d">• 水分偏差与两端磅差率</text>
+  <text x="1044" y="241" class="bar-d">• 异常复检原因分布统计</text>
+
+  <!-- Bottom note -->
+  <rect x="20" y="292" width="1240" height="50" rx="8" fill="#f6f8fb" stroke="#cbd8e8" stroke-width="1.2"/>
+  <text x="640" y="322" text-anchor="middle" class="sub">入库严把准入关 · 在库实时记增减 · 出库严把交付关 · 质量统计长期留痕可查</text>
+</svg>
