@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="912" viewBox="0 0 1440 912" role="img" aria-labelledby="title desc">
+<title id="title">和光云链平台总体架构</title>
+<desc id="desc">左侧为官网、企业工作区、运营后台和和光资讯，共用平台业务服务。右侧为独立 RICSE ERP。企业开通且员工获权时，可以从小程序工作区切入对应 ERP 实例。下方列出未来独立小程序和可选 ERP 单据交换。</desc>
+<style>text{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<defs>
+<marker id="m16685d" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16685d"/></marker>
+<marker id="m365e8f" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#365e8f"/></marker>
+<marker id="m995010" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#995010"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="912" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="48" y="66" text-anchor="start" font-size="40" font-weight="650" fill="#142e38">和光云链平台总体架构</text>
+<text x="49" y="106" text-anchor="start" font-size="22" font-weight="400" fill="#375460">目标架构与移动过渡方案</text>
+<text x="1392" y="65" text-anchor="end" font-size="18" font-weight="400" fill="#375460">2026 年 12 月 8 日</text>
+<rect x="40" y="140" width="810" height="568" rx="18" fill="#eef7f4" stroke="#c3dad3" stroke-width="1.5"/>
+<rect x="880" y="140" width="520" height="568" rx="18" fill="#f0f4fa" stroke="#cbd7e7" stroke-width="1.5"/>
+<text x="64" y="186" text-anchor="start" font-size="29" font-weight="650" fill="#16685d">和光云链平台</text>
+<text x="64" y="217" text-anchor="start" font-size="19" font-weight="400" fill="#375460">面向公众、入驻企业及平台运营方</text>
+<text x="903" y="186" text-anchor="start" font-size="29" font-weight="650" fill="#365e8f">RICSE 企业 ERP</text>
+<text x="903" y="217" text-anchor="start" font-size="19" font-weight="400" fill="#375460">现有企业继续使用，后续可按企业部署</text>
+<rect x="62" y="250" width="246" height="140" rx="10" fill="#ffffff" stroke="#bed6cf" stroke-width="1.5"/>
+<text x="75" y="281" text-anchor="start" font-size="22" font-weight="630" fill="#16685d">官网与企业工作区</text>
+<text x="75" y="310" text-anchor="start" font-size="17" font-weight="500" fill="#375460">heguang-web</text>
+<text x="75" y="348" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">/  资讯门户</text>
+<text x="75" y="374" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">/workspace  企业办事</text>
+<rect x="321" y="250" width="218" height="140" rx="10" fill="#ffffff" stroke="#bed6cf" stroke-width="1.5"/>
+<text x="334" y="281" text-anchor="start" font-size="22" font-weight="630" fill="#16685d">平台运营后台</text>
+<text x="334" y="310" text-anchor="start" font-size="17" font-weight="500" fill="#375460">heguang-yunlian</text>
+<text x="334" y="348" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">/ops  运营人员</text>
+<text x="334" y="374" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">短期仅提供 Web</text>
+<rect x="552" y="250" width="274" height="140" rx="10" fill="#ffffff" stroke="#bed6cf" stroke-width="1.5"/>
+<text x="565" y="281" text-anchor="start" font-size="22" font-weight="630" fill="#16685d">和光资讯</text>
+<text x="565" y="310" text-anchor="start" font-size="17" font-weight="500" fill="#375460">heguang-mini-app</text>
+<text x="565" y="348" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">资讯为主，登录进入工作区</text>
+<text x="565" y="374" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">开通且获权时显示 RICSE</text>
+<rect x="904" y="250" width="236" height="140" rx="10" fill="#ffffff" stroke="#c1d1e3" stroke-width="1.5"/>
+<text x="917" y="281" text-anchor="start" font-size="22" font-weight="630" fill="#365e8f">RicseERP 模式</text>
+<text x="917" y="310" text-anchor="start" font-size="17" font-weight="500" fill="#375460">同一小程序内切换</text>
+<text x="917" y="348" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">使用当前企业 ERP 身份</text>
+<text x="917" y="374" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">可返回平台工作区</text>
+<rect x="1154" y="250" width="222" height="140" rx="10" fill="#ffffff" stroke="#c1d1e3" stroke-width="1.5"/>
+<text x="1167" y="281" text-anchor="start" font-size="22" font-weight="630" fill="#365e8f">ERP 管理后台</text>
+<text x="1167" y="310" text-anchor="start" font-size="17" font-weight="500" fill="#375460">ricse · Web</text>
+<text x="1167" y="348" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">企业内部人员登录</text>
+<text x="1167" y="374" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">使用本企业 ERP</text>
+<path d="M827 323 H900" stroke="#995010" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m995010)"/>
+<path d="M185 391 V417" stroke="#16685d" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 391 V417" stroke="#16685d" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M689 391 V417" stroke="#16685d" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 417 H689" stroke="#16685d" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 417 V446" stroke="#16685d" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m16685d)"/>
+<path d="M1022 391 V417" stroke="#365e8f" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1265 391 V417" stroke="#365e8f" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1022 417 H1265" stroke="#365e8f" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1144 417 V446" stroke="#365e8f" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m365e8f)"/>
+<rect x="62" y="450" width="764" height="132" rx="12" fill="#ffffff" stroke="#a5c7bd" stroke-width="1.5"/>
+<text x="82" y="487" text-anchor="start" font-size="26" font-weight="650" fill="#16685d">heguang-yunlian</text>
+<text x="320" y="486" text-anchor="start" font-size="22" font-weight="550" fill="#16685d">平台业务服务</text>
+<text x="82" y="526" text-anchor="start" font-size="20" font-weight="400" fill="#142e38">资讯行情、企业与授权、供需撮合、合同与履约、对账及运营工单</text>
+<text x="82" y="556" text-anchor="start" font-size="19" font-weight="400" fill="#375460">后台任务负责采集、发布分发、通知与失败重试</text>
+<rect x="904" y="450" width="472" height="132" rx="12" fill="#ffffff" stroke="#b4c7df" stroke-width="1.5"/>
+<text x="923" y="487" text-anchor="start" font-size="26" font-weight="650" fill="#365e8f">ricse</text>
+<text x="1004" y="486" text-anchor="start" font-size="22" font-weight="550" fill="#365e8f">企业 ERP 服务</text>
+<text x="923" y="526" text-anchor="start" font-size="20" font-weight="400" fill="#142e38">审批、采购销售、库存、磅单、质检、财务</text>
+<text x="923" y="556" text-anchor="start" font-size="19" font-weight="400" fill="#375460">移动业务请求发往当前企业对应的实例</text>
+<path d="M430 583 V611" stroke="#16685d" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m16685d)"/>
+<path d="M1144 583 V611" stroke="#365e8f" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m365e8f)"/>
+<rect x="62" y="615" width="764" height="71" rx="8" fill="#dbeee8" stroke="none" stroke-width="1.5"/>
+<rect x="904" y="615" width="472" height="71" rx="8" fill="#dfe9f5" stroke="none" stroke-width="1.5"/>
+<text x="82" y="645" text-anchor="start" font-size="22" font-weight="630" fill="#16685d">平台数据库与文件</text>
+<text x="82" y="671" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">已发布内容、各方确认的合同版本、车次凭证及对账记录</text>
+<text x="923" y="645" text-anchor="start" font-size="22" font-weight="630" fill="#365e8f">企业 ERP 数据库与文件</text>
+<text x="923" y="671" text-anchor="start" font-size="18" font-weight="400" fill="#142e38">企业内部单据、账簿、审批及作业记录</text>
+<text x="43" y="756" text-anchor="start" font-size="24" font-weight="630" fill="#142e38">后续扩展</text>
+<rect x="40" y="778" width="660" height="100" rx="12" fill="#faf7f0" stroke="#e1d5be" stroke-width="1.5"/>
+<rect x="720" y="778" width="680" height="100" rx="12" fill="#faf7f0" stroke="#e1d5be" stroke-width="1.5"/>
+<text x="59" y="811" text-anchor="start" font-size="22" font-weight="620" fill="#142e38">独立 ERP 小程序「氟萤直上」</text>
+<text x="59" y="848" text-anchor="start" font-size="19" font-weight="400" fill="#375460">内部作业 → RICSE；公开资讯、行情 → 和光云链平台。</text>
+<text x="739" y="811" text-anchor="start" font-size="22" font-weight="620" fill="#142e38">ERP 单据关联与交换 · 中低优先级</text>
+<text x="739" y="848" text-anchor="start" font-size="19" font-weight="400" fill="#375460">平台 ↔ 私有、SaaS 或第三方 ERP，依企业授权按单交换。</text>
+</svg>
