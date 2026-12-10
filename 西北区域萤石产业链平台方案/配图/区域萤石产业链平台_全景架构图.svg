@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="960" viewBox="0 0 1560 960" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">区域萤石产业链平台全景架构图</title>
+  <desc id="desc">面向区域萤石与氟化工产业集群的产业链平台全景架构图（商务蓝灰配色），重点体现门户的信息行情研究与供需对接能力、全链入驻企业独立协作工作台、五大核心业务服务板块、五流贯通底座及企业自有ERP边界。</desc>
+  <defs>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#24528a"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a6b25"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #142338; }
+      .headline { font-size: 34px; font-weight: 700; fill: #0f2c59; }
+      .sub { font-size: 18px; fill: #4a5d75; }
+      .meta { font-size: 15px; fill: #586c84; }
+      .banner-title { font-size: 23px; font-weight: 700; fill: #ffffff; }
+      .banner-note { font-size: 16px; font-weight: 500; fill: #d7e4f5; }
+      .layer-title { font-size: 19px; font-weight: 700; fill: #163a6b; }
+      .card-title { font-size: 16px; font-weight: 700; fill: #1a2f4b; }
+      .card-title-core { font-size: 16px; font-weight: 700; fill: #0f2c59; }
+      .card-text { font-size: 13px; fill: #445870; }
+      .mod-head { font-size: 15.5px; font-weight: 700; fill: #163a6b; }
+      .mod-item { font-size: 13.5px; fill: #314660; }
+      .pill-text { font-size: 13.5px; font-weight: 600; fill: #ffffff; }
+      .base-text { font-size: 14.5px; font-weight: 600; fill: #163a6b; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #1d467d; }
+      .sec-text { font-size: 13px; fill: #52667e; }
+      .erp-head { font-size: 21px; font-weight: 700; fill: #2c3a4f; }
+      .erp-sub { font-size: 13.5px; font-weight: 600; fill: #55657d; }
+      .erp-item { font-size: 13.5px; fill: #3c4b61; }
+      .eco-head { font-size: 18.5px; font-weight: 700; fill: #7a5622; }
+      .eco-role { font-size: 14.5px; font-weight: 700; fill: #634419; }
+      .eco-desc { font-size: 12.5px; fill: #735c3b; }
+      .link-label { font-size: 12.5px; font-weight: 700; fill: #9a6b25; }
+      .link-sub { font-size: 11.5px; fill: #7c5c2c; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1560" height="960" fill="#ffffff"/>
+
+  <!-- Header -->
+  <text x="40" y="58" class="headline">区域萤石产业链平台全景架构图</text>
+  <text x="42" y="92" class="sub">以氟化工需求企业保供降本为核心牵引 · 全链企业协同 · 不替代企业内部 ERP</text>
+  <text x="1520" y="58" text-anchor="end" class="meta">面向氟化工核心企业价值视图</text>
+
+  <!-- Main Platform Container -->
+  <rect x="40" y="116" width="1112" height="804" rx="18" fill="#f4f7fb" stroke="#b8c9de" stroke-width="2"/>
+  <path d="M58 116 H1134 Q1152 116 1152 134 V176 H40 V134 Q40 116 58 116Z" fill="#0f2c59"/>
+  <text x="64" y="155" class="banner-title">区域萤石产业链平台（跨企业数字化协同基础设施）</text>
+  <text x="1128" y="154" text-anchor="end" class="banner-note">看得清 · 控得住 · 降得下 · 合规稳</text>
+
+  <!-- Layer 1: Portals & Workbenches -->
+  <text x="64" y="206" class="layer-title">一、多端协同入口层（门户聚信息 · 工作台办业务 · 伙伴按授权协同）</text>
+
+  <!-- Card 1: Portal (Rich info, industry data, market prices, research, supply-demand) -->
+  <rect x="64" y="220" width="372" height="124" rx="10" fill="#ffffff" stroke="#c3d2e4" stroke-width="1.4"/>
+  <text x="80" y="248" class="card-title">产业门户（Web 官网 / 小程序首页）</text>
+  <text x="80" y="274" class="card-text">• 行业资讯、政策解读、产业研究与风险预警</text>
+  <text x="80" y="299" class="card-text">• 分品位行情指数、产能/库存/区域供需与进出口数据</text>
+  <text x="80" y="324" class="card-text">• 公开采购计划、现货/月度供需意向（附参考标准）</text>
+
+  <!-- Card 2: Service & Institutional Endpoints -->
+  <rect x="450" y="220" width="296" height="124" rx="10" fill="#ffffff" stroke="#c3d2e4" stroke-width="1.4"/>
+  <text x="466" y="248" class="card-title">服务与机构协同端（授权接入）</text>
+  <text x="466" y="274" class="card-text">• 承运/仓储/质检：接单与凭证回传</text>
+  <text x="466" y="299" class="card-text">• 银行/保理：有效期内四流授权核验</text>
+  <text x="466" y="324" class="card-text">• 园区/协会：脱敏区域汇总态势视图</text>
+
+  <!-- Card 3: Enterprise Workbench (For ALL onboarded enterprises) -->
+  <rect x="760" y="220" width="372" height="124" rx="10" fill="#e9f1fb" stroke="#163a6b" stroke-width="2"/>
+  <text x="776" y="248" class="card-title-core">企业协作工作台（入驻企业独立空间）</text>
+  <text x="776" y="274" class="card-text">• 面向所有入驻企业（需求/矿山/选厂/贸易商）</text>
+  <text x="776" y="299" class="card-text">• 独立隔离空间，按角色处理采销待办与授权</text>
+  <text x="776" y="324" class="card-text">• 办理询报价、签约、逐车履约、验收与对账结算</text>
+
+  <!-- Arrows Layer 1 -> Layer 2 -->
+  <g fill="none" stroke="#24528a" stroke-width="1.8" stroke-linecap="round">
+    <path d="M250 344 V358 H946 V344 M598 344 V358"/>
+    <path d="M598 358 V374" marker-end="url(#arrow-navy)"/>
+  </g>
+
+  <!-- Layer 2: Five Core Business Service Modules -->
+  <rect x="64" y="378" width="1068" height="232" rx="12" fill="#ffffff" stroke="#c0d0e3" stroke-width="1.5"/>
+  <text x="80" y="408" class="layer-title">二、核心业务服务层（五大协同服务板块）</text>
+  <text x="1116" y="407" text-anchor="end" class="sec-text">若涉进口萤石补货，可按需延伸跨境贸易协同板块</text>
+
+  <!-- Module 1 -->
+  <rect x="80" y="424" width="196" height="170" rx="9" fill="#f8fafd" stroke="#cbd8e8" stroke-width="1.3"/>
+  <path d="M89 424 H267 Q276 424 276 433 V462 H80 V433 Q80 424 89 424Z" fill="#e5edf7"/>
+  <text x="178" y="449" text-anchor="middle" class="mod-head">产业资讯与资源研究</text>
+  <text x="94" y="486" class="mod-item">• 资讯解读与研究报告</text>
+  <text x="94" y="512" class="mod-item">• 分品位行情与价格指数</text>
+  <text x="94" y="538" class="mod-item">• 产能/供需与进出口数据</text>
+  <text x="94" y="564" class="mod-item">• 资源成本图与风险预警</text>
+
+  <!-- Module 2 -->
+  <rect x="290" y="424" width="196" height="170" rx="9" fill="#f8fafd" stroke="#cbd8e8" stroke-width="1.3"/>
+  <path d="M299 424 H477 Q486 424 486 433 V462 H290 V433 Q290 424 299 424Z" fill="#e5edf7"/>
+  <text x="388" y="449" text-anchor="middle" class="mod-head">交易协同与逐车履约</text>
+  <text x="304" y="486" class="mod-item">• 长协/试样/补货需求</text>
+  <text x="304" y="512" class="mod-item">• 询报价与电子/纸签</text>
+  <text x="304" y="538" class="mod-item">• 磅单/样品/质检关联</text>
+  <text x="304" y="564" class="mod-item">• 合格先结 · 争议复核</text>
+
+  <!-- Module 3 -->
+  <rect x="500" y="424" width="196" height="170" rx="9" fill="#f8fafd" stroke="#cbd8e8" stroke-width="1.3"/>
+  <path d="M509 424 H687 Q696 424 696 433 V462 H500 V433 Q500 424 509 424Z" fill="#e5edf7"/>
+  <text x="598" y="449" text-anchor="middle" class="mod-head">数字仓储与智慧物流</text>
+  <text x="514" y="486" class="mod-item">• 运力询价与回程配货</text>
+  <text x="514" y="512" class="mod-item">• GPS 轨迹与滞留预警</text>
+  <text x="514" y="538" class="mod-item">• 监管仓批次库位台账</text>
+  <text x="514" y="564" class="mod-item">• 货权锁定与电子仓单</text>
+
+  <!-- Module 4 -->
+  <rect x="710" y="424" width="196" height="170" rx="9" fill="#f8fafd" stroke="#cbd8e8" stroke-width="1.3"/>
+  <path d="M719 424 H897 Q906 424 906 433 V462 H710 V433 Q710 424 719 424Z" fill="#e5edf7"/>
+  <text x="808" y="449" text-anchor="middle" class="mod-head">供应链金融服务</text>
+  <text x="724" y="486" class="mod-item">• 订单与应收融资通道</text>
+  <text x="724" y="512" class="mod-item">• 电子仓单质押与放货</text>
+  <text x="724" y="538" class="mod-item">• 银行受托支付协同</text>
+  <text x="724" y="564" class="mod-item">• 四流一致授权核验</text>
+
+  <!-- Module 5 -->
+  <rect x="920" y="424" width="196" height="170" rx="9" fill="#f8fafd" stroke="#cbd8e8" stroke-width="1.3"/>
+  <path d="M929 424 H1107 Q1116 424 1116 433 V462 H920 V433 Q920 424 929 424Z" fill="#e5edf7"/>
+  <text x="1018" y="449" text-anchor="middle" class="mod-head">萤石产业大脑</text>
+  <text x="934" y="486" class="mod-item">• 供应商与线路评价</text>
+  <text x="934" y="512" class="mod-item">• 长协份额与备选优化</text>
+  <text x="934" y="538" class="mod-item">• 交付稳定性动态分析</text>
+  <text x="934" y="564" class="mod-item">• 园区脱敏流向与保供</text>
+
+  <!-- Arrow Layer 2 -> Layer 3 -->
+  <path d="M598 610 V634" fill="none" stroke="#24528a" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+
+  <!-- Layer 3: Five Flows & Trusted Data Base -->
+  <rect x="64" y="638" width="1068" height="142" rx="12" fill="#e6eef7" stroke="#b4c6dc" stroke-width="1.4"/>
+  <text x="80" y="668" class="layer-title">三、五流贯通机制与可信数据底座（按合同 · 批次 · 车次交叉印证）</text>
+
+  <!-- 5 Flow Pills -->
+  <rect x="80" y="684" width="196" height="36" rx="18" fill="#163a6b"/>
+  <text x="178" y="707" text-anchor="middle" class="pill-text">信息流 · 行情与可交量</text>
+
+  <rect x="290" y="684" width="196" height="36" rx="18" fill="#163a6b"/>
+  <text x="388" y="707" text-anchor="middle" class="pill-text">商流 · 标准合同与报价</text>
+
+  <rect x="500" y="684" width="196" height="36" rx="18" fill="#163a6b"/>
+  <text x="598" y="707" text-anchor="middle" class="pill-text">物流 · 轨迹仓储与磅单</text>
+
+  <rect x="710" y="684" width="196" height="36" rx="18" fill="#163a6b"/>
+  <text x="808" y="707" text-anchor="middle" class="pill-text">资金流 · 分车结算融资</text>
+
+  <rect x="920" y="684" width="196" height="36" rx="18" fill="#163a6b"/>
+  <text x="1018" y="707" text-anchor="middle" class="pill-text">监管流 · 四流合规存证</text>
+
+  <!-- Data Base Bar -->
+  <rect x="80" y="730" width="1036" height="36" rx="7" fill="#ffffff" stroke="#bfd0e4" stroke-width="1.2"/>
+  <text x="598" y="753" text-anchor="middle" class="base-text">九类可信数据底座：主体资质 · 矿源资源 · 商品标准 · 交易合同 · 仓储批次 · 物流轨迹 · 质检磅单 · 金融结算 · 监管存证</text>
+
+  <!-- Layer 4: Security & Compliance -->
+  <rect x="64" y="796" width="1068" height="104" rx="12" fill="#ffffff" stroke="#c0d0e3" stroke-width="1.4"/>
+  <text x="80" y="824" class="layer-title">四、权限隔离与合规安全保障体系</text>
+
+  <rect x="80" y="836" width="248" height="50" rx="7" fill="#f6f8fb" stroke="#d3dfec"/>
+  <text x="94" y="857" class="sec-title">企业级多租户数据隔离</text>
+  <text x="94" y="877" class="sec-text">采购底价与专有白名单严密保密</text>
+
+  <rect x="342" y="836" width="248" height="50" rx="7" fill="#f6f8fb" stroke="#d3dfec"/>
+  <text x="356" y="857" class="sec-title">按单分级授权机制</text>
+  <text x="356" y="877" class="sec-text">银行与园区仅见授权或脱敏视图</text>
+
+  <rect x="605" y="836" width="248" height="50" rx="7" fill="#f6f8fb" stroke="#d3dfec"/>
+  <text x="619" y="857" class="sec-title">贸易真实性全链留痕</text>
+  <text x="619" y="877" class="sec-text">四流交叉印证 · 满足审计合规</text>
+
+  <rect x="868" y="836" width="248" height="50" rx="7" fill="#f6f8fb" stroke="#d3dfec"/>
+  <text x="882" y="857" class="sec-title">资质效期与合规预警</text>
+  <text x="882" y="877" class="sec-text">矿山/运力/仓储资质到期自动提醒</text>
+
+  <!-- Right Top: Enterprise Internal ERP Boundary -->
+  <rect x="1264" y="116" width="256" height="264" rx="15" fill="#f5f6f8" stroke="#9aa7b8" stroke-width="1.8"/>
+  <text x="1282" y="148" class="erp-sub">系统边界外 · 不替代内部系统</text>
+  <text x="1282" y="182" class="erp-head">企业自有 ERP / MES</text>
+  <path d="M1282 198 H1502" stroke="#d3dbe5"/>
+  <text x="1282" y="228" class="erp-item">• 内部审批、排产与领用管理</text>
+  <text x="1282" y="256" class="erp-item">• 厂内库存、成本核算与入账</text>
+  <text x="1282" y="284" class="erp-item">• 独立部署与数据主权保留</text>
+  <text x="1282" y="312" class="erp-item">• 无需改造即可使用平台</text>
+  <text x="1282" y="352" class="erp-sub">轻量关联 / 授权自动回传凭证</text>
+
+  <!-- Connection: Enterprise Workbench <-> ERP -->
+  <path d="M1134 282 H1260" fill="none" stroke="#9a6b25" stroke-width="2.1" stroke-dasharray="6 4" marker-start="url(#arrow-gold)" marker-end="url(#arrow-gold)"/>
+  <text x="1208" y="264" text-anchor="middle" class="link-label">按单授权交换</text>
+  <text x="1208" y="303" text-anchor="middle" class="link-sub">单号关联 / 凭证</text>
+
+  <!-- Right Bottom: Ecosystem Collaborators -->
+  <rect x="1264" y="402" width="256" height="518" rx="15" fill="#fbf9f5" stroke="#d4c3a3" stroke-width="1.6"/>
+  <text x="1282" y="436" class="eco-head">平台协同参与方网络</text>
+  <path d="M1282 450 H1502" stroke="#e4d7be"/>
+
+  <rect x="1278" y="464" width="228" height="63" rx="8" fill="#ffffff" stroke="#e5dac3"/>
+  <text x="1292" y="488" class="eco-role">氟化工需求企业（核心牵引）</text>
+  <text x="1292" y="511" class="eco-desc">统筹寻源保供 · 逐车验收结算</text>
+
+  <rect x="1278" y="539" width="228" height="63" rx="8" fill="#ffffff" stroke="#e5dac3"/>
+  <text x="1292" y="563" class="eco-role">矿企 · 选矿厂 · 贸易商</text>
+  <text x="1292" y="586" class="eco-desc">余量报价 · 采销统筹 · 发运回款</text>
+
+  <rect x="1278" y="614" width="228" height="63" rx="8" fill="#ffffff" stroke="#e5dac3"/>
+  <text x="1292" y="638" class="eco-role">承运商与司机</text>
+  <text x="1292" y="661" class="eco-desc">接单传轨迹 · 电子签收 · 回程配货</text>
+
+  <rect x="1278" y="689" width="228" height="63" rx="8" fill="#ffffff" stroke="#e5dac3"/>
+  <text x="1292" y="713" class="eco-role">仓储与监管仓</text>
+  <text x="1292" y="736" class="eco-desc">批次台账 · 电子仓单 · 按指令放货</text>
+
+  <rect x="1278" y="764" width="228" height="63" rx="8" fill="#ffffff" stroke="#e5dac3"/>
+  <text x="1292" y="788" class="eco-role">第三方采样与检测机构</text>
+  <text x="1292" y="811" class="eco-desc">批次采样留样 · 报告绑定车次</text>
+
+  <rect x="1278" y="839" width="228" height="63" rx="8" fill="#ffffff" stroke="#e5dac3"/>
+  <text x="1292" y="863" class="eco-role">银行保理 · 园区与协会</text>
+  <text x="1292" y="886" class="eco-desc">授权核验放款 · 脱敏汇总保供</text>
+
+  <!-- Connection: Ecosystem <-> Platform -->
+  <path d="M1262 522 H1156" fill="none" stroke="#24528a" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <path d="M1262 704 H1156" fill="none" stroke="#24528a" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <text x="1208" y="508" text-anchor="middle" class="sec-title">协同赋能</text>
+  <text x="1208" y="690" text-anchor="middle" class="sec-title">数据上链</text>
+</svg>
