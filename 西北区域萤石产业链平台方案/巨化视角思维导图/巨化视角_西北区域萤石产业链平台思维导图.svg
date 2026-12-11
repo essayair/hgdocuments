@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="1575" viewBox="0 0 2800 1575" xml:lang="zh-CN">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7FAFE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2C59"/>
+      <stop offset="100%" stop-color="#19427C"/>
+    </linearGradient>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+    </style>
+  </defs>
+  <rect width="2800" height="1575" fill="url(#bgGrad)"/>
+  <rect x="34" y="142" width="1346" height="1345" rx="18" fill="#F4F7FC" fill-opacity="0.55" stroke="#E0E9F5" stroke-width="1.2"/>
+  <rect x="1420" y="142" width="1346" height="1345" rx="18" fill="#FAFBFD" fill-opacity="0.7" stroke="#E0E9F5" stroke-width="1.2"/>
+  <text x="58" y="170" font-size="14" font-weight="700" fill="#52667E">左侧主线：厂外断点破局 · 巨化平台职责 · 八方生态协同</text>
+  <text x="2742" y="170" text-anchor="end" font-size="14" font-weight="700" fill="#52667E">右侧主线：一笔萤石五步闭环 · 巨化四大价值 · 甘肃生态共赢</text>
+  <rect x="0" y="0" width="2800" height="128" fill="#0F2C59"/>
+  <rect x="0" y="123" width="2800" height="5" fill="#C59B4B"/>
+  <text x="62" y="42" font-size="16" font-weight="700" fill="#DFBA73" letter-spacing="1">Juhua Fluorochemical Supply Chain Perspective  ·  V5.1</text>
+  <text x="62" y="88" font-size="34" font-weight="700" fill="#FFFFFF">巨化视角：西北区域萤石产业链平台协同与价值思维导图</text>
+  <text x="2738" y="82" text-anchor="end" font-size="18" fill="#CFE0F5">以西北氟化工基地连续生产保供为核心牵引  |  矿选产能 · 辐射中转 · 入出库质控 · 四维共赢</text>
+  <path d="M 1252.0 821.5 C 1202.1 821.5, 1205.9 460.5, 1156.0 460.5" fill="none" stroke="#163A6B" stroke-width="3.6" stroke-opacity="0.88"/>
+  <path d="M 876.0 460.5 C 835.4 460.5, 838.6 330.0, 798.0 330.0" fill="none" stroke="#163A6B" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 876.0 460.5 C 835.4 460.5, 838.6 417.0, 798.0 417.0" fill="none" stroke="#163A6B" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 876.0 460.5 C 835.4 460.5, 838.6 504.0, 798.0 504.0" fill="none" stroke="#163A6B" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 876.0 460.5 C 835.4 460.5, 838.6 591.0, 798.0 591.0" fill="none" stroke="#163A6B" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1252.0 821.5 C 1202.1 821.5, 1205.9 797.5, 1156.0 797.5" fill="none" stroke="#0F2C59" stroke-width="3.6" stroke-opacity="0.88"/>
+  <path d="M 876.0 797.5 C 835.4 797.5, 838.6 727.0, 798.0 727.0" fill="none" stroke="#0F2C59" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 876.0 797.5 C 835.4 797.5, 838.6 868.0, 798.0 868.0" fill="none" stroke="#0F2C59" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1252.0 821.5 C 1202.1 821.5, 1205.9 1158.5, 1156.0 1158.5" fill="none" stroke="#1D5B79" stroke-width="3.6" stroke-opacity="0.88"/>
+  <path d="M 876.0 1158.5 C 835.4 1158.5, 838.6 1031.0, 798.0 1031.0" fill="none" stroke="#1D5B79" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 876.0 1158.5 C 835.4 1158.5, 838.6 1172.0, 798.0 1172.0" fill="none" stroke="#1D5B79" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 876.0 1158.5 C 835.4 1158.5, 838.6 1299.5, 798.0 1299.5" fill="none" stroke="#1D5B79" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1548.0 821.5 C 1597.9 821.5, 1594.1 451.5, 1644.0 451.5" fill="none" stroke="#24528A" stroke-width="3.6" stroke-opacity="0.88"/>
+  <path d="M 1924.0 451.5 C 1964.6 451.5, 1961.4 237.0, 2002.0 237.0" fill="none" stroke="#24528A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 451.5 C 1964.6 451.5, 1961.4 351.0, 2002.0 351.0" fill="none" stroke="#24528A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 451.5 C 1964.6 451.5, 1961.4 465.0, 2002.0 465.0" fill="none" stroke="#24528A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 451.5 C 1964.6 451.5, 1961.4 579.0, 2002.0 579.0" fill="none" stroke="#24528A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 451.5 C 1964.6 451.5, 1961.4 679.5, 2002.0 679.5" fill="none" stroke="#24528A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1548.0 821.5 C 1597.9 821.5, 1594.1 919.0, 1644.0 919.0" fill="none" stroke="#1F6E6C" stroke-width="3.6" stroke-opacity="0.88"/>
+  <path d="M 1924.0 919.0 C 1964.6 919.0, 1961.4 788.5, 2002.0 788.5" fill="none" stroke="#1F6E6C" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 919.0 C 1964.6 919.0, 1961.4 875.5, 2002.0 875.5" fill="none" stroke="#1F6E6C" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 919.0 C 1964.6 919.0, 1961.4 962.5, 2002.0 962.5" fill="none" stroke="#1F6E6C" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 919.0 C 1964.6 919.0, 1961.4 1049.5, 2002.0 1049.5" fill="none" stroke="#1F6E6C" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1548.0 821.5 C 1597.9 821.5, 1594.1 1289.0, 1644.0 1289.0" fill="none" stroke="#8C5E1A" stroke-width="3.6" stroke-opacity="0.88"/>
+  <path d="M 1924.0 1289.0 C 1964.6 1289.0, 1961.4 1158.5, 2002.0 1158.5" fill="none" stroke="#8C5E1A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 1289.0 C 1964.6 1289.0, 1961.4 1245.5, 2002.0 1245.5" fill="none" stroke="#8C5E1A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 1289.0 C 1964.6 1289.0, 1961.4 1332.5, 2002.0 1332.5" fill="none" stroke="#8C5E1A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <path d="M 1924.0 1289.0 C 1964.6 1289.0, 1961.4 1419.5, 2002.0 1419.5" fill="none" stroke="#8C5E1A" stroke-width="2.1" stroke-opacity="0.72"/>
+  <rect x="1246.0" y="732.5" width="308" height="178" rx="24" fill="#0F2C59" fill-opacity="0.10"/>
+  <rect x="1252.0" y="738.5" width="296" height="166" rx="20" fill="url(#rootGrad)" stroke="#C59B4B" stroke-width="3.5"/>
+  <rect x="1270.0" y="756.5" width="260" height="28" rx="14" fill="#234F8C" stroke="#C59B4B" stroke-width="1"/>
+  <text x="1400.0" y="775.5" text-anchor="middle" font-size="14" font-weight="700" fill="#F2D492">核心牵引企业视角</text>
+  <text x="1400.0" y="818.5" text-anchor="middle" font-size="25" font-weight="700" fill="#FFFFFF">巨化 · 萤石保供</text>
+  <text x="1400.0" y="850.5" text-anchor="middle" font-size="21" font-weight="700" fill="#E6F0FA">西北区域产业链平台</text>
+  <text x="1400.0" y="882.5" text-anchor="middle" font-size="13.5" fill="#BBD0EA">连续生产稳链 · 厂外跨企业协同</text>
+  <rect x="878.0" y="426.5" width="280" height="74" rx="12" fill="#0F2C59" fill-opacity="0.08"/>
+  <rect x="876.0" y="423.5" width="280" height="74" rx="12" fill="#163A6B"/>
+  <rect x="1144.0" y="437.5" width="6" height="46" rx="3" fill="#DFBA73"/>
+  <text x="1016.0" y="454.5" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">一、厂外现实断点</text>
+  <text x="1016.0" y="479.5" text-anchor="middle" font-size="13.5" fill="#DCE8F7">为什么需要跨企业协同</text>
+  <rect x="64.0" y="295.5" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="292.5" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#B8CAE0" stroke-width="1.4"/>
+  <path d="M 72.0 292.5 H 788.0 Q 798.0 292.5 798.0 302.5 V 322.5 H 62.0 V 302.5 Q 62.0 292.5 72.0 292.5 Z" fill="#F2F6FC"/>
+  <rect x="62.0" y="292.5" width="6" height="75" rx="3" fill="#163A6B"/>
+  <text x="80.0" y="313.5" font-size="16.5" font-weight="700" fill="#163A6B">矿选底数难摸清</text>
+  <circle cx="85.0" cy="342.5" r="3.2" fill="#163A6B"/>
+  <text x="96.0" y="347.5" font-size="16.5" fill="#1E293B">矿山与选厂分散，设备工艺（浮选/重选）、实际产能与可交余量不透明</text>
+  <rect x="64.0" y="382.5" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="379.5" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#B8CAE0" stroke-width="1.4"/>
+  <path d="M 72.0 379.5 H 788.0 Q 798.0 379.5 798.0 389.5 V 409.5 H 62.0 V 389.5 Q 62.0 379.5 72.0 379.5 Z" fill="#F2F6FC"/>
+  <rect x="62.0" y="379.5" width="6" height="75" rx="3" fill="#163A6B"/>
+  <text x="80.0" y="400.5" font-size="16.5" font-weight="700" fill="#163A6B">辐射集并效益未释放</text>
+  <circle cx="85.0" cy="429.5" r="3.2" fill="#163A6B"/>
+  <text x="96.0" y="434.5" font-size="16.5" fill="#1E293B">产销运距长、节点多，点对点线下衔接使辐射半径中转与回程配载未打通</text>
+  <rect x="64.0" y="469.5" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="466.5" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#B8CAE0" stroke-width="1.4"/>
+  <path d="M 72.0 466.5 H 788.0 Q 798.0 466.5 798.0 476.5 V 496.5 H 62.0 V 476.5 Q 62.0 466.5 72.0 466.5 Z" fill="#F2F6FC"/>
+  <rect x="62.0" y="466.5" width="6" height="75" rx="3" fill="#163A6B"/>
+  <text x="80.0" y="487.5" font-size="16.5" font-weight="700" fill="#163A6B">入出库与质控缺贯通</text>
+  <circle cx="85.0" cy="516.5" r="3.2" fill="#163A6B"/>
+  <text x="96.0" y="521.5" font-size="16.5" fill="#1E293B">单批货实时增减、两端磅差及入出库两道质量把关缺少统一动态记录</text>
+  <rect x="64.0" y="556.5" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="553.5" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#B8CAE0" stroke-width="1.4"/>
+  <path d="M 72.0 553.5 H 788.0 Q 798.0 553.5 798.0 563.5 V 583.5 H 62.0 V 563.5 Q 62.0 553.5 72.0 553.5 Z" fill="#F2F6FC"/>
+  <rect x="62.0" y="553.5" width="6" height="75" rx="3" fill="#163A6B"/>
+  <text x="80.0" y="574.5" font-size="16.5" font-weight="700" fill="#163A6B">厂内外数字化落差</text>
+  <circle cx="85.0" cy="603.5" r="3.2" fill="#163A6B"/>
+  <text x="96.0" y="608.5" font-size="16.5" fill="#1E293B">巨化内部 ERP/MES 完善，而中上游数字化基础弱，厂外数据难衔接计划</text>
+  <rect x="878.0" y="763.5" width="280" height="74" rx="12" fill="#0F2C59" fill-opacity="0.08"/>
+  <rect x="876.0" y="760.5" width="280" height="74" rx="12" fill="#0F2C59"/>
+  <rect x="1144.0" y="774.5" width="6" height="46" rx="3" fill="#DFBA73"/>
+  <text x="1016.0" y="791.5" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">二、巨化在平台上</text>
+  <text x="1016.0" y="816.5" text-anchor="middle" font-size="13.5" fill="#DCE8F7">看什么 · 做什么</text>
+  <rect x="64.0" y="665.5" width="736" height="129" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="662.5" width="736" height="129" rx="10" fill="#FFFFFF" stroke="#9EB7D9" stroke-width="1.4"/>
+  <path d="M 72.0 662.5 H 788.0 Q 798.0 662.5 798.0 672.5 V 692.5 H 62.0 V 672.5 Q 62.0 662.5 72.0 662.5 Z" fill="#EDF3FB"/>
+  <rect x="62.0" y="662.5" width="6" height="129" rx="3" fill="#0F2C59"/>
+  <text x="80.0" y="683.5" font-size="16.5" font-weight="700" fill="#0F2C59">看得清（信息可视）</text>
+  <circle cx="85.0" cy="712.5" r="3.2" fill="#0F2C59"/>
+  <text x="96.0" y="717.5" font-size="16.5" fill="#1E293B">矿选实体分布、设备产能负荷与方圆辐射半径</text>
+  <circle cx="85.0" cy="739.5" r="3.2" fill="#0F2C59"/>
+  <text x="96.0" y="744.5" font-size="16.5" fill="#1E293B">直发 vs 中转每干吨到厂综合成本比选、在途进度与中转仓可提余量</text>
+  <circle cx="85.0" cy="766.5" r="3.2" fill="#0F2C59"/>
+  <text x="96.0" y="771.5" font-size="16.5" fill="#1E293B">单批货入出库实时增减台账与五维质量统计</text>
+  <rect x="64.0" y="806.5" width="736" height="129" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="803.5" width="736" height="129" rx="10" fill="#FFFFFF" stroke="#9EB7D9" stroke-width="1.4"/>
+  <path d="M 72.0 803.5 H 788.0 Q 798.0 803.5 798.0 813.5 V 833.5 H 62.0 V 813.5 Q 62.0 803.5 72.0 803.5 Z" fill="#EDF3FB"/>
+  <rect x="62.0" y="803.5" width="6" height="129" rx="3" fill="#0F2C59"/>
+  <text x="80.0" y="824.5" font-size="16.5" font-weight="700" fill="#0F2C59">办得成（业务协同）</text>
+  <circle cx="85.0" cy="853.5" r="3.2" fill="#0F2C59"/>
+  <text x="96.0" y="858.5" font-size="16.5" fill="#1E293B">分级发布长协计划、新矿征样窗口与当期补货需求</text>
+  <circle cx="85.0" cy="880.5" r="3.2" fill="#0F2C59"/>
+  <text x="96.0" y="885.5" font-size="16.5" fill="#1E293B">线上电子签或线下用印上传；存量长协可直接按发运计划接入</text>
+  <circle cx="85.0" cy="907.5" r="3.2" fill="#0F2C59"/>
+  <text x="96.0" y="912.5" font-size="16.5" fill="#1E293B">逐车验收实行“合格先结、争议单列”；与自有 ERP 按需直用/单号/授权回传</text>
+  <rect x="878.0" y="1124.5" width="280" height="74" rx="12" fill="#0F2C59" fill-opacity="0.08"/>
+  <rect x="876.0" y="1121.5" width="280" height="74" rx="12" fill="#1D5B79"/>
+  <rect x="1144.0" y="1135.5" width="6" height="46" rx="3" fill="#DFBA73"/>
+  <text x="1016.0" y="1152.5" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">三、带动八类伙伴</text>
+  <text x="1016.0" y="1177.5" text-anchor="middle" font-size="13.5" fill="#DCE8F7">谁来配合巨化协同</text>
+  <rect x="64.0" y="969.5" width="736" height="129" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="966.5" width="736" height="129" rx="10" fill="#FFFFFF" stroke="#ADCEDB" stroke-width="1.4"/>
+  <path d="M 72.0 966.5 H 788.0 Q 798.0 966.5 798.0 976.5 V 996.5 H 62.0 V 976.5 Q 62.0 966.5 72.0 966.5 Z" fill="#EFF7FA"/>
+  <rect x="62.0" y="966.5" width="6" height="129" rx="3" fill="#1D5B79"/>
+  <text x="80.0" y="987.5" font-size="16.5" font-weight="700" fill="#1D5B79">上游产销供给侧</text>
+  <circle cx="85.0" cy="1016.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1021.5" font-size="16.5" fill="#1E293B">上游矿山：登记位置、储量、出矿量与原矿品位，按半径就近配选</text>
+  <circle cx="85.0" cy="1043.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1048.5" font-size="16.5" fill="#1E293B">选矿加工企业：展示设备工艺、产能与实际产量，承接试加工与精粉长协</text>
+  <circle cx="85.0" cy="1070.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1075.5" font-size="16.5" fill="#1E293B">产业链贸易企业：隔离管理采销，组织零散余量集并与电子仓单盘活</text>
+  <rect x="64.0" y="1110.5" width="736" height="129" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="1107.5" width="736" height="129" rx="10" fill="#FFFFFF" stroke="#ADCEDB" stroke-width="1.4"/>
+  <path d="M 72.0 1107.5 H 788.0 Q 798.0 1107.5 798.0 1117.5 V 1137.5 H 62.0 V 1117.5 Q 62.0 1107.5 72.0 1107.5 Z" fill="#EFF7FA"/>
+  <rect x="62.0" y="1107.5" width="6" height="129" rx="3" fill="#1D5B79"/>
+  <text x="80.0" y="1128.5" font-size="16.5" font-weight="700" fill="#1D5B79">履约服务配套侧</text>
+  <circle cx="85.0" cy="1157.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1162.5" font-size="16.5" fill="#1E293B">承运商与司机：接短驳/干线运单，回传在途轨迹、电子签收与回程配载</text>
+  <circle cx="85.0" cy="1184.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1189.5" font-size="16.5" fill="#1E293B">仓储与中转交收仓：记实时增减与净结存，依约签发仓单并凭指令放货</text>
+  <circle cx="85.0" cy="1211.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1216.5" font-size="16.5" fill="#1E293B">第三方质检机构：按样品编号提交入库、出库两道检测报告与留样记录</text>
+  <rect x="64.0" y="1251.5" width="736" height="102" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="62.0" y="1248.5" width="736" height="102" rx="10" fill="#FFFFFF" stroke="#ADCEDB" stroke-width="1.4"/>
+  <path d="M 72.0 1248.5 H 788.0 Q 798.0 1248.5 798.0 1258.5 V 1278.5 H 62.0 V 1258.5 Q 62.0 1248.5 72.0 1248.5 Z" fill="#EFF7FA"/>
+  <rect x="62.0" y="1248.5" width="6" height="102" rx="3" fill="#1D5B79"/>
+  <text x="80.0" y="1269.5" font-size="16.5" font-weight="700" fill="#1D5B79">金融与治理侧</text>
+  <circle cx="85.0" cy="1298.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1303.5" font-size="16.5" fill="#1E293B">银行与保理：授权期内独立核验四流与仓单，办理受托支付及融资授信</text>
+  <circle cx="85.0" cy="1325.5" r="3.2" fill="#1D5B79"/>
+  <text x="96.0" y="1330.5" font-size="16.5" fill="#1E293B">政府、园区与协会：授权脱敏看区域产销、库存与运力态势，统筹保供配套</text>
+  <rect x="1646.0" y="417.5" width="280" height="74" rx="12" fill="#0F2C59" fill-opacity="0.08"/>
+  <rect x="1644.0" y="414.5" width="280" height="74" rx="12" fill="#24528A"/>
+  <rect x="1650.0" y="428.5" width="6" height="46" rx="3" fill="#DFBA73"/>
+  <text x="1784.0" y="445.5" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">四、一笔萤石闭环</text>
+  <text x="1784.0" y="470.5" text-anchor="middle" font-size="13.5" fill="#DCE8F7">五步全链业务落地</text>
+  <rect x="2004.0" y="189.0" width="736" height="102" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="186.0" width="736" height="102" rx="10" fill="#FFFFFF" stroke="#B4C8E2" stroke-width="1.4"/>
+  <path d="M 2012.0 186.0 H 2728.0 Q 2738.0 186.0 2738.0 196.0 V 216.0 H 2002.0 V 196.0 Q 2002.0 186.0 2012.0 186.0 Z" fill="#F2F6FC"/>
+  <rect x="2002.0" y="186.0" width="6" height="102" rx="3" fill="#24528A"/>
+  <text x="2020.0" y="207.0" font-size="16.5" font-weight="700" fill="#24528A">3.1 矿选寻源与辐射中转</text>
+  <circle cx="2025.0" cy="236.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="241.0" font-size="16.5" fill="#1E293B">建矿选实体底数就近选矿；交通节点设中转仓集并分等；汇聚辐射集成需求</text>
+  <circle cx="2025.0" cy="263.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="268.0" font-size="16.5" fill="#1E293B">出厂/加工、短驳中转、干线、检测与水分损耗统一折算每干吨到厂综合成本</text>
+  <rect x="2004.0" y="303.0" width="736" height="102" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="300.0" width="736" height="102" rx="10" fill="#FFFFFF" stroke="#B4C8E2" stroke-width="1.4"/>
+  <path d="M 2012.0 300.0 H 2728.0 Q 2738.0 300.0 2738.0 310.0 V 330.0 H 2002.0 V 310.0 Q 2002.0 300.0 2012.0 300.0 Z" fill="#F2F6FC"/>
+  <rect x="2002.0" y="300.0" width="6" height="102" rx="3" fill="#24528A"/>
+  <text x="2020.0" y="321.0" font-size="16.5" font-weight="700" fill="#24528A">3.2 标采签约与逐车履约</text>
+  <circle cx="2025.0" cy="350.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="355.0" font-size="16.5" fill="#1E293B">内置品位/扣杂/复检参考口径；支持多模式签约及运仓检单项委托</text>
+  <circle cx="2025.0" cy="377.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="382.0" font-size="16.5" fill="#1E293B">逐车绑定磅单、样品号与化验报告折算干吨；合格车次先结、争议留样复检单列</text>
+  <rect x="2004.0" y="417.0" width="736" height="102" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="414.0" width="736" height="102" rx="10" fill="#FFFFFF" stroke="#B4C8E2" stroke-width="1.4"/>
+  <path d="M 2012.0 414.0 H 2728.0 Q 2738.0 414.0 2738.0 424.0 V 444.0 H 2002.0 V 424.0 Q 2002.0 414.0 2012.0 414.0 Z" fill="#F2F6FC"/>
+  <rect x="2002.0" y="414.0" width="6" height="102" rx="3" fill="#24528A"/>
+  <text x="2020.0" y="435.0" font-size="16.5" font-weight="700" fill="#24528A">3.3 单批货入出库与两道质控</text>
+  <circle cx="2025.0" cy="464.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="469.0" font-size="16.5" fill="#1E293B">合同号·批次·车次·样品号·仓位一码贯通；入出库增量/减量/锁定/净结存实时同步</text>
+  <circle cx="2025.0" cy="491.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="496.0" font-size="16.5" fill="#1E293B">入库防混批、出库凭档放行；持续统计合格率、品位波动、水分偏差与磅差率</text>
+  <rect x="2004.0" y="531.0" width="736" height="102" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="528.0" width="736" height="102" rx="10" fill="#FFFFFF" stroke="#B4C8E2" stroke-width="1.4"/>
+  <path d="M 2012.0 528.0 H 2728.0 Q 2738.0 528.0 2738.0 538.0 V 558.0 H 2002.0 V 538.0 Q 2002.0 528.0 2012.0 528.0 Z" fill="#F2F6FC"/>
+  <rect x="2002.0" y="528.0" width="6" height="102" rx="3" fill="#24528A"/>
+  <text x="2020.0" y="549.0" font-size="16.5" font-weight="700" fill="#24528A">3.4 在途可视与四流一致</text>
+  <circle cx="2025.0" cy="578.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="583.0" font-size="16.5" fill="#1E293B">实时位置与冬季/汛期路况预警；遇拒收或窗口调整依托备选仓协同改送</text>
+  <circle cx="2025.0" cy="605.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="610.0" font-size="16.5" fill="#1E293B">按授权开放四流核验，合同/货物/资金/发票逐车印证，源头防空转贸易风险</text>
+  <rect x="2004.0" y="645.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="642.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#B4C8E2" stroke-width="1.4"/>
+  <path d="M 2012.0 642.0 H 2728.0 Q 2738.0 642.0 2738.0 652.0 V 672.0 H 2002.0 V 652.0 Q 2002.0 642.0 2012.0 642.0 Z" fill="#F2F6FC"/>
+  <rect x="2002.0" y="642.0" width="6" height="75" rx="3" fill="#24528A"/>
+  <text x="2020.0" y="663.0" font-size="16.5" font-weight="700" fill="#24528A">3.5 跨周期信息与资源沉淀</text>
+  <circle cx="2025.0" cy="692.0" r="3.2" fill="#24528A"/>
+  <text x="2036.0" y="697.0" font-size="16.5" fill="#1E293B">准时率、入出库质量统计与线路真实成本自动回流矿选档案，优化长协与应急备选</text>
+  <rect x="1646.0" y="885.0" width="280" height="74" rx="12" fill="#0F2C59" fill-opacity="0.08"/>
+  <rect x="1644.0" y="882.0" width="280" height="74" rx="12" fill="#1F6E6C"/>
+  <rect x="1650.0" y="896.0" width="6" height="46" rx="3" fill="#DFBA73"/>
+  <text x="1784.0" y="913.0" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">五、巨化四大价值</text>
+  <text x="1784.0" y="938.0" text-anchor="middle" font-size="13.5" fill="#DCE8F7">稳计划 · 稳质量 · 控风险</text>
+  <rect x="2004.0" y="754.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="751.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#A8D5D3" stroke-width="1.4"/>
+  <path d="M 2012.0 751.0 H 2728.0 Q 2738.0 751.0 2738.0 761.0 V 781.0 H 2002.0 V 761.0 Q 2002.0 751.0 2012.0 751.0 Z" fill="#EFF8F7"/>
+  <rect x="2002.0" y="751.0" width="6" height="75" rx="3" fill="#1F6E6C"/>
+  <text x="2020.0" y="772.0" font-size="16.5" font-weight="700" fill="#1F6E6C">连续生产计划更从容</text>
+  <circle cx="2025.0" cy="801.0" r="3.2" fill="#1F6E6C"/>
+  <text x="2036.0" y="806.0" font-size="16.5" fill="#1E293B">潜在矿源→核实可交量→已确认到货三层核实，叠加中转余量与在途动态预判缺口</text>
+  <rect x="2004.0" y="841.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="838.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#A8D5D3" stroke-width="1.4"/>
+  <path d="M 2012.0 838.0 H 2728.0 Q 2738.0 838.0 2738.0 848.0 V 868.0 H 2002.0 V 848.0 Q 2002.0 838.0 2012.0 838.0 Z" fill="#EFF8F7"/>
+  <rect x="2002.0" y="838.0" width="6" height="75" rx="3" fill="#1F6E6C"/>
+  <text x="2020.0" y="859.0" font-size="16.5" font-weight="700" fill="#1F6E6C">入厂质量更稳 · 账实可查</text>
+  <circle cx="2025.0" cy="888.0" r="3.2" fill="#1F6E6C"/>
+  <text x="2036.0" y="893.0" font-size="16.5" fill="#1E293B">入出库实时增减与两道质控可追溯至矿源、选厂与留样档案，减少混批与波动</text>
+  <rect x="2004.0" y="928.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="925.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#A8D5D3" stroke-width="1.4"/>
+  <path d="M 2012.0 925.0 H 2728.0 Q 2738.0 925.0 2738.0 935.0 V 955.0 H 2002.0 V 935.0 Q 2002.0 925.0 2012.0 925.0 Z" fill="#EFF8F7"/>
+  <rect x="2002.0" y="925.0" width="6" height="75" rx="3" fill="#1F6E6C"/>
+  <text x="2020.0" y="946.0" font-size="16.5" font-weight="700" fill="#1F6E6C">成本比选与风险更清晰</text>
+  <circle cx="2025.0" cy="975.0" r="3.2" fill="#1F6E6C"/>
+  <text x="2036.0" y="980.0" font-size="16.5" fill="#1E293B">同口径横向比选直发与中转方案；穿透识别多家供方背后的同源加工或通道依赖</text>
+  <rect x="2004.0" y="1015.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="1012.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#A8D5D3" stroke-width="1.4"/>
+  <path d="M 2012.0 1012.0 H 2728.0 Q 2738.0 1012.0 2738.0 1022.0 V 1042.0 H 2002.0 V 1022.0 Q 2002.0 1012.0 2012.0 1012.0 Z" fill="#EFF8F7"/>
+  <rect x="2002.0" y="1012.0" width="6" height="75" rx="3" fill="#1F6E6C"/>
+  <text x="2020.0" y="1033.0" font-size="16.5" font-weight="700" fill="#1F6E6C">四流留痕 · 审计更省心</text>
+  <circle cx="2025.0" cy="1062.0" r="3.2" fill="#1F6E6C"/>
+  <text x="2036.0" y="1067.0" font-size="16.5" fill="#1E293B">询报价、扣补与四流凭证关联存档，内外审计证据完整，采购与产值统计口径清晰</text>
+  <rect x="1646.0" y="1255.0" width="280" height="74" rx="12" fill="#0F2C59" fill-opacity="0.08"/>
+  <rect x="1644.0" y="1252.0" width="280" height="74" rx="12" fill="#8C5E1A"/>
+  <rect x="1650.0" y="1266.0" width="6" height="46" rx="3" fill="#DFBA73"/>
+  <text x="1784.0" y="1283.0" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">六、生态与甘肃格局</text>
+  <text x="1784.0" y="1308.0" text-anchor="middle" font-size="13.5" fill="#DCE8F7">产业升级 · 政企共赢</text>
+  <rect x="2004.0" y="1124.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="1121.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#DFCAA2" stroke-width="1.4"/>
+  <path d="M 2012.0 1121.0 H 2728.0 Q 2738.0 1121.0 2738.0 1131.0 V 1151.0 H 2002.0 V 1131.0 Q 2002.0 1121.0 2012.0 1121.0 Z" fill="#FBF7EE"/>
+  <rect x="2002.0" y="1121.0" width="6" height="75" rx="3" fill="#8C5E1A"/>
+  <text x="2020.0" y="1142.0" font-size="16.5" font-weight="700" fill="#8C5E1A">产业链协同秩序升级</text>
+  <circle cx="2025.0" cy="1171.0" r="3.2" fill="#8C5E1A"/>
+  <text x="2036.0" y="1176.0" font-size="16.5" fill="#1E293B">中小矿选与服务商低门槛上链，推动行业从短期博弈转向基于履约实绩的长期协作</text>
+  <rect x="2004.0" y="1211.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="1208.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#DFCAA2" stroke-width="1.4"/>
+  <path d="M 2012.0 1208.0 H 2728.0 Q 2738.0 1208.0 2738.0 1218.0 V 1238.0 H 2002.0 V 1218.0 Q 2002.0 1208.0 2012.0 1208.0 Z" fill="#FBF7EE"/>
+  <rect x="2002.0" y="1208.0" width="6" height="75" rx="3" fill="#8C5E1A"/>
+  <text x="2020.0" y="1229.0" font-size="16.5" font-weight="700" fill="#8C5E1A">上游与协作方实际增益</text>
+  <circle cx="2025.0" cy="1258.0" r="3.2" fill="#8C5E1A"/>
+  <text x="2036.0" y="1263.0" font-size="16.5" fill="#1E293B">矿山稳回款、选厂凭实绩接单并改工艺、贸易商仓单盘活、运仓检降空驶增单量</text>
+  <rect x="2004.0" y="1298.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="1295.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#DFCAA2" stroke-width="1.4"/>
+  <path d="M 2012.0 1295.0 H 2728.0 Q 2738.0 1295.0 2738.0 1305.0 V 1325.0 H 2002.0 V 1305.0 Q 2002.0 1295.0 2012.0 1295.0 Z" fill="#FBF7EE"/>
+  <rect x="2002.0" y="1295.0" width="6" height="75" rx="3" fill="#8C5E1A"/>
+  <text x="2020.0" y="1316.0" font-size="16.5" font-weight="700" fill="#8C5E1A">甘肃本地产业与税收沉淀</text>
+  <circle cx="2025.0" cy="1345.0" r="3.2" fill="#8C5E1A"/>
+  <text x="2036.0" y="1350.0" font-size="16.5" fill="#1E293B">原矿就近进本地选厂深加工、减少粗放外流；节点集聚服务业，产值合规税收留甘</text>
+  <rect x="2004.0" y="1385.0" width="736" height="75" rx="10" fill="#0F2C59" fill-opacity="0.05"/>
+  <rect x="2002.0" y="1382.0" width="736" height="75" rx="10" fill="#FFFFFF" stroke="#DFCAA2" stroke-width="1.4"/>
+  <path d="M 2012.0 1382.0 H 2728.0 Q 2738.0 1382.0 2738.0 1392.0 V 1412.0 H 2002.0 V 1392.0 Q 2002.0 1382.0 2012.0 1382.0 Z" fill="#FBF7EE"/>
+  <rect x="2002.0" y="1382.0" width="6" height="75" rx="3" fill="#8C5E1A"/>
+  <text x="2020.0" y="1403.0" font-size="16.5" font-weight="700" fill="#8C5E1A">地方政府精准治理与反哺</text>
+  <circle cx="2025.0" cy="1432.0" r="3.2" fill="#8C5E1A"/>
+  <text x="2036.0" y="1437.0" font-size="16.5" fill="#1E293B">授权脱敏实时掌握产销库存负荷，服务保供、安环能耗、合规及延链招商，反哺巨化</text>
+  <rect x="0" y="1501" width="2800" height="74" fill="#F1F5FA"/>
+  <line x1="0" y1="1501" x2="2800" y2="1501" stroke="#CBD8E8" stroke-width="1.5"/>
+  <text x="62" y="1544" font-size="15" font-weight="700" fill="#0F2C59">协同锚点：合同号 · 货物批次 · 运输车次 · 样品编号一码贯通</text>
+  <text x="2738" y="1544" text-anchor="end" font-size="14.5" fill="#52667E">对应《西北区域萤石产业链平台方案_V5.1》  |  支持导入 XMind / ProcessOn 的同名 .md 大纲已同步生成</text>
+</svg>
