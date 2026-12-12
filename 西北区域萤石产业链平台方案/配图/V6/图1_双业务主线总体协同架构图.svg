@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" xml:lang="zh-CN">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#163A6B"/>
+    </marker>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9A6B26"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="380" fill="#FFFFFF"/>
+
+  <!-- Left Entry Anchor: Juhua Demand Entry -->
+  <rect x="18" y="20" width="215" height="274" rx="12" fill="#0F2C59"/>
+  <rect x="18" y="20" width="215" height="38" rx="12" fill="#9A6B26"/>
+  <rect x="18" y="46" width="215" height="12" fill="#9A6B26"/>
+  <text x="125.5" y="45" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">启动前提 · 公信力入口</text>
+  <text x="125.5" y="88" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">巨化（西北基地）</text>
+  <text x="125.5" y="114" text-anchor="middle" font-size="13.5" font-weight="700" fill="#F3D49B">释放部分明确需求量</text>
+  <line x1="38" y1="132" x2="213" y2="132" stroke="#2D5288" stroke-width="1"/>
+  <text x="34" y="158" font-size="12.5" fill="#DCE8F8">▪ 明确质量指标与交货窗口</text>
+  <text x="34" y="182" font-size="12.5" fill="#DCE8F8">▪ 龙头公信力吸引上游入驻</text>
+  <text x="34" y="206" font-size="12.5" fill="#DCE8F8">▪ 破解冷启动“真货源不来、</text>
+  <text x="45" y="226" font-size="12.5" fill="#DCE8F8">真实区域数据采不到”难题</text>
+  <rect x="34" y="246" width="183" height="32" rx="6" fill="#183F78" stroke="#C59B4B" stroke-width="1"/>
+  <text x="125.5" y="267" text-anchor="middle" font-size="12" font-weight="700" fill="#F3D49B">目标：摸清底数 · 保供 · 扩贸</text>
+
+  <!-- Arrow from Entry to Mainline 1 -->
+  <path d="M233 95 H264" fill="none" stroke="#163A6B" stroke-width="2.4" marker-end="url(#arr)"/>
+  <!-- Arrow from Entry to Mainline 2 -->
+  <path d="M233 220 H264" fill="none" stroke="#9A6B26" stroke-width="2.4" marker-end="url(#arrGold)"/>
+
+  <!-- Top Band: Business Mainline 1 -->
+  <rect x="270" y="20" width="992" height="122" rx="10" fill="#F3F7FC" stroke="#B7CAE2" stroke-width="1.4"/>
+  <rect x="270" y="20" width="992" height="32" rx="10" fill="#163A6B"/>
+  <rect x="270" y="42" width="992" height="10" fill="#163A6B"/>
+  <text x="288" y="41" font-size="14" font-weight="700" fill="#FFFFFF">业务主线一：前置货源组织与准入核验（打牢开展业务前的区域数据与准入底盘）</text>
+
+  <!-- 4 Steps inside Mainline 1 -->
+  <rect x="286" y="62" width="218" height="68" rx="7" fill="#FFFFFF" stroke="#C9D8EB"/>
+  <text x="298" y="83" font-size="13" font-weight="700" fill="#0F2C59">① 分级需求与标准发布</text>
+  <text x="298" y="103" font-size="11.5" fill="#334155">长协 / 征样 / 补货分级发布</text>
+  <text x="298" y="120" font-size="11.5" fill="#334155">锁定巨化技术协议与容差</text>
+
+  <path d="M504 96 H524" fill="none" stroke="#163A6B" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <rect x="530" y="62" width="232" height="68" rx="7" fill="#FFFFFF" stroke="#C9D8EB"/>
+  <text x="542" y="83" font-size="13" font-weight="700" fill="#0F2C59">② 矿选分开摸底与取样留证</text>
+  <text x="542" y="103" font-size="11.5" fill="#334155">驻地核实矿山储量与选厂工艺产能</text>
+  <text x="542" y="120" font-size="11.5" fill="#334155">前置采样封存 + 干吨到厂成本折算</text>
+
+  <path d="M762 96 H782" fill="none" stroke="#163A6B" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <rect x="788" y="62" width="222" height="68" rx="7" fill="#FFFFFF" stroke="#C9D8EB"/>
+  <text x="800" y="83" font-size="13" font-weight="700" fill="#0F2C59">③ 入驻法律协议与规则锁定</text>
+  <text x="800" y="103" font-size="11.5" fill="#334155">签署入驻履约承诺协议立惩戒依据</text>
+  <text x="800" y="120" font-size="11.5" fill="#334155">发车前锁定质检、裁决、结算、仓储</text>
+
+  <path d="M1010 96 H1030" fill="none" stroke="#163A6B" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <rect x="1036" y="62" width="210" height="68" rx="7" fill="#E8F0FA" stroke="#163A6B" stroke-width="1.4"/>
+  <text x="1048" y="83" font-size="13" font-weight="700" fill="#0F2C59">④ 合格货源池动态更新</text>
+  <text x="1048" y="103" font-size="11.5" fill="#1E3A5F">供方持续在线更新负荷与余量</text>
+  <text x="1048" y="120" font-size="11.5" font-weight="700" fill="#0F2C59">巨化直接在线跟踪与采集</text>
+
+  <!-- Down connector from Mainline 1 Pool to Mainline 2 -->
+  <path d="M1141 130 V152" fill="none" stroke="#163A6B" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Middle Band: Business Mainline 2 -->
+  <rect x="270" y="156" width="992" height="138" rx="10" fill="#FBF8F1" stroke="#DFC9A0" stroke-width="1.4"/>
+  <rect x="270" y="156" width="992" height="32" rx="10" fill="#8C5E1A"/>
+  <rect x="270" y="178" width="992" height="10" fill="#8C5E1A"/>
+  <text x="288" y="177" font-size="14" font-weight="700" fill="#FFFFFF">业务主线二：分级标准衔接与贸易协同转化（按“上游货源能否直接对上巨化标准”分流履约）</text>
+
+  <!-- Path A (light) -->
+  <rect x="286" y="196" width="295" height="88" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="298" y="216" font-size="12.5" font-weight="700" fill="#24528A">路径 A · 合标直采与存量接入（自然延伸）</text>
+  <text x="298" y="236" font-size="11.3" fill="#334155">▪ 指标/批量/账期均合标：撮合直签、在线跟踪对账</text>
+  <text x="298" y="254" font-size="11.3" fill="#334155">▪ 线下存量长协：可从发运计划接入采集过程数据</text>
+  <text x="298" y="272" font-size="11.3" fill="#334155">▪ 专项服务接口：按需单委托监管仓、物流、质检</text>
+
+  <!-- Path B (core focus) -->
+  <rect x="596" y="196" width="650" height="88" rx="7" fill="#FFFFFF" stroke="#C59B4B" stroke-width="1.6"/>
+  <text x="610" y="216" font-size="12.8" font-weight="700" fill="#7A5012">路径 B · 标准错配货源：“三级标准衔接 + 实力贸易商全责兜底”（核心主攻）</text>
+
+  <rect x="610" y="226" width="188" height="48" rx="6" fill="#F4F7FB" stroke="#B8CAE0"/>
+  <text x="704" y="245" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2C59">供方标准（贴合上游）</text>
+  <text x="704" y="264" text-anchor="middle" font-size="11" fill="#334155">按产出收货 · 入仓分段快结</text>
+
+  <path d="M798 250 H818" fill="none" stroke="#9A6B26" stroke-width="2" marker-end="url(#arrGold)"/>
+
+  <rect x="822" y="226" width="204" height="48" rx="6" fill="#FEF6E6" stroke="#C59B4B"/>
+  <text x="924" y="245" text-anchor="middle" font-size="12" font-weight="700" fill="#7A5012">贸易方标准（中间兜底）</text>
+  <text x="924" y="264" text-anchor="middle" font-size="11" fill="#334155">监管仓分堆 · 淡储旺供 · 担账期质量</text>
+
+  <path d="M1026 250 H1046" fill="none" stroke="#9A6B26" stroke-width="2" marker-end="url(#arrGold)"/>
+
+  <rect x="1050" y="226" width="182" height="48" rx="6" fill="#E8F0FA" stroke="#0F2C59"/>
+  <text x="1141" y="245" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2C59">需方标准（对齐巨化）</text>
+  <text x="1141" y="264" text-anchor="middle" font-size="11" fill="#334155">到厂验收账期 · 第三方复检裁决</text>
+
+  <!-- Bottom Foundation Bar: Digital System Tool -->
+  <rect x="18" y="308" width="1244" height="54" rx="10" fill="#0F2C59"/>
+  <text x="38" y="332" font-size="13.5" font-weight="700" fill="#F3D49B">数字化供应链平台系统（效率与数据积累工具底座）</text>
+  <text x="38" y="351" font-size="11.8" fill="#DCE8F8">合同号·批次·车次·样品号·仓位一码贯通  |  前端供方/仓/车实时上传 + 系统自动初审拦截  |  巨化 1 名运营管控多供方  |  持续沉淀西北萤石活底账 · 三档对接 ERP</text>
+</svg>

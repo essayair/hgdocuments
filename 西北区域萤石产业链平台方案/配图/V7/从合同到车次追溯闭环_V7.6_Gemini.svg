@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="340" viewBox="0 0 1240 340" xml:lang="zh-CN">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#155685"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1240" height="340" rx="10" fill="#F1F6FB"/>
+
+  <!-- Top Traceability Spine -->
+  <rect x="20" y="16" width="1200" height="52" rx="8" fill="#0E365D"/>
+  <text x="42" y="48" font-size="15.5" font-weight="700" fill="#FFFFFF">五项关联追溯记录：</text>
+  <rect x="210" y="25" width="170" height="34" rx="6" fill="#155685" stroke="#82A9C7" stroke-width="1.2"/>
+  <text x="295" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">合同号</text>
+  <text x="397" y="47" text-anchor="middle" font-size="15" fill="#82A9C7">↔</text>
+  <rect x="414" y="25" width="170" height="34" rx="6" fill="#155685" stroke="#82A9C7" stroke-width="1.2"/>
+  <text x="499" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">货物批次</text>
+  <text x="601" y="47" text-anchor="middle" font-size="15" fill="#82A9C7">↔</text>
+  <rect x="618" y="25" width="170" height="34" rx="6" fill="#155685" stroke="#82A9C7" stroke-width="1.2"/>
+  <text x="703" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">运输车次</text>
+  <text x="805" y="47" text-anchor="middle" font-size="15" fill="#82A9C7">↔</text>
+  <rect x="822" y="25" width="170" height="34" rx="6" fill="#155685" stroke="#82A9C7" stroke-width="1.2"/>
+  <text x="907" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">样品编号</text>
+  <text x="1009" y="47" text-anchor="middle" font-size="15" fill="#82A9C7">↔</text>
+  <rect x="1026" y="25" width="174" height="34" rx="6" fill="#155685" stroke="#82A9C7" stroke-width="1.2"/>
+  <text x="1113" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">仓位台账</text>
+
+  <!-- 4 Process Gate Cards -->
+  <!-- Gate 1 -->
+  <rect x="20" y="86" width="276" height="190" rx="9" fill="#FFFFFF" stroke="#B9D0E4" stroke-width="1.4"/>
+  <rect x="20" y="86" width="276" height="38" rx="9" fill="#155685"/>
+  <rect x="20" y="114" width="276" height="10" fill="#155685"/>
+  <text x="36" y="110" font-size="14.5" font-weight="700" fill="#FFFFFF">01 签约时明确核验依据</text>
+  <text x="36" y="146" font-size="12.5" fill="#1E354D">▪ 确认购销合同与供方承诺品位范围</text>
+  <text x="36" y="170" font-size="12.5" fill="#1E354D">▪ 按合同与采购技术协议记录：</text>
+  <text x="48" y="191" font-size="12" fill="#385670">- 指标基准与允许偏差</text>
+  <text x="48" y="211" font-size="12" fill="#385670">- 分档扣补与拒收条件</text>
+  <text x="36" y="236" font-size="12" font-weight="700" fill="#0E365D">▪ 供发运前检查与到厂验收共同使用</text>
+
+  <path d="M296 181 H322" fill="none" stroke="#155685" stroke-width="2.2" marker-end="url(#ar)"/>
+
+  <!-- Gate 2 -->
+  <rect x="328" y="86" width="276" height="190" rx="9" fill="#FFFFFF" stroke="#B9D0E4" stroke-width="1.4"/>
+  <rect x="328" y="86" width="276" height="38" rx="9" fill="#155685"/>
+  <rect x="328" y="114" width="276" height="10" fill="#155685"/>
+  <text x="344" y="110" font-size="14.5" font-weight="700" fill="#FFFFFF">02 发运前核对货物与单据</text>
+  <text x="344" y="146" font-size="12.5" fill="#1E354D">▪ 供方或监管仓逐车登记车牌、司机</text>
+  <text x="356" y="166" font-size="12.5" fill="#1E354D">与所属批次，上传磅单及质检结果</text>
+  <text x="344" y="191" font-size="12.5" fill="#1E354D">▪ 工作台检查单据齐全性，核对品位、</text>
+  <text x="356" y="211" font-size="12.5" fill="#1E354D">关键杂质、水分和粒度是否符合约定</text>
+  <text x="344" y="236" font-size="12" font-weight="700" fill="#8F5B14">▪ 缺单或超标时提示复核，按约处理</text>
+
+  <path d="M604 181 H630" fill="none" stroke="#155685" stroke-width="2.2" marker-end="url(#ar)"/>
+
+  <!-- Gate 3 -->
+  <rect x="636" y="86" width="286" height="190" rx="9" fill="#FFFFFF" stroke="#B9D0E4" stroke-width="1.4"/>
+  <rect x="636" y="86" width="286" height="38" rx="9" fill="#155685"/>
+  <rect x="636" y="114" width="286" height="10" fill="#155685"/>
+  <text x="652" y="110" font-size="14.5" font-weight="700" fill="#FFFFFF">03 经仓中转核实库存与两道质控</text>
+  <text x="652" y="146" font-size="12.3" fill="#1E354D">▪ <tspan font-weight="700" fill="#0E365D">可提数量</tspan>：实时更新入库增量、出库</text>
+  <text x="664" y="165" font-size="12.2" fill="#385670">减量、可用余量、锁定量与净结存</text>
+  <text x="652" y="189" font-size="12.3" fill="#1E354D">▪ <tspan font-weight="700" fill="#0E365D">入仓质控</tspan>：过磅取样编号分堆，隔离不合格</text>
+  <text x="652" y="212" font-size="12.3" fill="#1E354D">▪ <tspan font-weight="700" fill="#0E365D">出仓质控</tspan>：调初检留样复磅，生成随车凭证</text>
+  <text x="652" y="236" font-size="12" font-weight="700" fill="#0E365D">▪ 分批出库均可查原始矿源、选厂与去向</text>
+
+  <path d="M922 181 H948" fill="none" stroke="#155685" stroke-width="2.2" marker-end="url(#ar)"/>
+
+  <!-- Gate 4 -->
+  <rect x="954" y="86" width="266" height="190" rx="9" fill="#FFFFFF" stroke="#0E365D" stroke-width="1.6"/>
+  <rect x="954" y="86" width="266" height="38" rx="9" fill="#0E365D"/>
+  <rect x="954" y="114" width="266" height="10" fill="#0E365D"/>
+  <text x="970" y="110" font-size="14.5" font-weight="700" fill="#FFFFFF">04 在途监管与到厂逐车核对</text>
+  <text x="970" y="146" font-size="12.3" fill="#1E354D">▪ <tspan font-weight="700" fill="#0E365D">在途</tspan>：对照轨迹、ETA与收货时段，</text>
+  <text x="982" y="165" font-size="12.2" fill="#385670">提醒停留/偏航/路况延误，协调备选仓</text>
+  <text x="970" y="189" font-size="12.3" fill="#1E354D">▪ <tspan font-weight="700" fill="#0E365D">到厂</tspan>：比对同车发收净重与化验，</text>
+  <text x="982" y="208" font-size="12.2" fill="#385670">按约折算干吨</text>
+  <text x="970" y="236" font-size="12" font-weight="700" fill="#0E365D">▪ 容差内入对账单 · 超差单列复核</text>
+
+  <!-- Bottom Dual Path Strip -->
+  <rect x="20" y="290" width="1200" height="36" rx="6" fill="#E3EEF8" stroke="#B9D0E4"/>
+  <text x="620" y="313" text-anchor="middle" font-size="12.8" font-weight="700" fill="#0E365D">两种物理路径同样穿透追溯：产地直发按批次关联发收两端车次  |  经仓中转完整保留“入库批次 → 分堆仓位 → 分批出库车次”对应关系</text>
+</svg>

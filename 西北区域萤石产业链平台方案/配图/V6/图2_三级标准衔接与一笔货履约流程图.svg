@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" xml:lang="zh-CN">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F2C59"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9A6B26"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="390" fill="#FFFFFF"/>
+
+  <!-- Top Platform Digital Trace Banner -->
+  <rect x="20" y="14" width="1240" height="54" rx="9" fill="#0F2C59"/>
+  <text x="40" y="37" font-size="14" font-weight="700" fill="#F3D49B">数字化供应链平台全程在线协同与留证</text>
+  <text x="40" y="56" font-size="12" fill="#DCE8F8">① 发布巨化需求与技术标准   ② 矿选准入核验与入驻协议约束   ③ 出厂/入出仓过磅质检实时台账   ④ 在途轨迹预警   ⑤ 两端比对、合格先结争议单列</text>
+
+  <!-- Main Physical Goods Flow (Left -> Center -> Right) -->
+  <!-- Node 1: Upstream Mine / Plant -->
+  <rect x="20" y="92" width="265" height="142" rx="10" fill="#F4F7FB" stroke="#9EB7D9" stroke-width="1.5"/>
+  <rect x="20" y="92" width="265" height="34" rx="10" fill="#163A6B"/>
+  <rect x="20" y="116" width="265" height="10" fill="#163A6B"/>
+  <text x="152.5" y="114" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">上游矿山 · 选矿加工企业</text>
+  <text x="36" y="148" font-size="12.2" font-weight="700" fill="#0F2C59">【第一层：供方标准】</text>
+  <text x="36" y="169" font-size="11.8" fill="#334155">▪ 经实地认证与前置取样入池</text>
+  <text x="36" y="189" font-size="11.8" fill="#334155">▪ 逐车上传出厂磅单与化验参数</text>
+  <text x="36" y="209" font-size="11.8" fill="#334155">▪ 诉求：按实际产出交货、快回款</text>
+
+  <!-- Arrow 1: Goods to Warehouse -->
+  <path d="M285 163 H387" fill="none" stroke="#0F2C59" stroke-width="2.6" marker-end="url(#arrB)"/>
+  <text x="336" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F2C59">短驳/专线发运</text>
+  <text x="336" y="182" text-anchor="middle" font-size="10.8" fill="#52667E">源头校验达标发车</text>
+
+  <!-- Node 2: Supervised Warehouse -->
+  <rect x="392" y="92" width="404" height="142" rx="10" fill="#F4F7FB" stroke="#0F2C59" stroke-width="1.6"/>
+  <rect x="392" y="92" width="404" height="34" rx="10" fill="#0F2C59"/>
+  <rect x="392" y="116" width="404" height="10" fill="#0F2C59"/>
+  <text x="594" y="114" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">合作监管仓（辐射节点集并 · 两道质量把关）</text>
+  <text x="408" y="148" font-size="11.6" fill="#1E293B">▪ <tspan font-weight="700" fill="#0F2C59">入仓把关</tspan>：检定地磅过磅、视频监控、一式三份取样留样</text>
+  <text x="408" y="169" font-size="11.6" fill="#1E293B">▪ <tspan font-weight="700" fill="#0F2C59">分堆与台账</tspan>：按品位分堆定级；入/出/可用/锁定/净结存实时同步</text>
+  <text x="408" y="190" font-size="11.6" fill="#1E293B">▪ <tspan font-weight="700" fill="#0F2C59">出仓把关</tspan>：凭货权指令、调初检留样与复磅核验随车出具质量凭证</text>
+  <text x="408" y="211" font-size="11.6" fill="#1E293B">▪ <tspan font-weight="700" fill="#0F2C59">分级匹配</tspan>：高标批次定向供巨化，差异化批次匹配外部供应链贸易</text>
+
+  <!-- Arrow 2: Qualified Goods to Juhua -->
+  <path d="M796 163 H975" fill="none" stroke="#0F2C59" stroke-width="2.6" marker-end="url(#arrB)"/>
+  <text x="885" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F2C59">达标精粉干线发运</text>
+  <text x="885" y="182" text-anchor="middle" font-size="10.8" fill="#52667E">在途定位轨迹与异常预警</text>
+
+  <!-- Node 3: Juhua Base -->
+  <rect x="980" y="92" width="280" height="142" rx="10" fill="#EBF2FC" stroke="#0F2C59" stroke-width="1.8"/>
+  <rect x="980" y="92" width="280" height="34" rx="10" fill="#0F2C59"/>
+  <rect x="980" y="116" width="280" height="10" fill="#0F2C59"/>
+  <text x="1120" y="114" text-anchor="middle" font-size="14.5" font-weight="700" fill="#F3D49B">巨化（西北基地 / 贸易端）</text>
+  <text x="996" y="148" font-size="12.2" font-weight="700" fill="#0F2C59">【第三层：需方标准】</text>
+  <text x="996" y="169" font-size="11.8" fill="#334155">▪ 到厂过磅、化验验收、干吨折算</text>
+  <text x="996" y="189" font-size="11.8" fill="#334155">▪ 合格车次先结，争议车次单列复检</text>
+  <text x="996" y="209" font-size="11.8" fill="#334155">▪ 验收开票后按约定账期合规付款</text>
+
+  <!-- Lower Center Hub: Trading Company (Middle Responsibility Bearer) -->
+  <rect x="380" y="256" width="420" height="116" rx="10" fill="#FEF7EA" stroke="#C59B4B" stroke-width="1.8"/>
+  <rect x="380" y="256" width="420" height="32" rx="10" fill="#8C5E1A"/>
+  <rect x="380" y="278" width="420" height="10" fill="#8C5E1A"/>
+  <text x="590" y="277" text-anchor="middle" font-size="13.8" font-weight="700" fill="#FFFFFF">【第二层：贸易方标准】实力贸易商（货权承接与全责兜底主体）</text>
+  <text x="398" y="308" font-size="11.6" fill="#334155">▪ 与供方采销、与巨化独立签约，全权承担垫资账期、质量达标与交期责任</text>
+  <text x="398" y="328" font-size="11.6" fill="#334155">▪ 发挥市场化“淡储旺供”跨期蓄水池调节（自担市场波动盈亏，锁单严履约）</text>
+  <text x="398" y="348" font-size="11.6" fill="#7A5012">▪ 授权期内可凭真实仓单或巨化验收应收记录对接银行保理获取低成本资金</text>
+
+  <!-- Fund Flow Left: Trader -> Supplier -->
+  <path d="M380 305 H152 V236" fill="none" stroke="#9A6B26" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrG)"/>
+  <rect x="172" y="286" width="188" height="38" rx="6" fill="#FFFDF8" stroke="#DFC9A0"/>
+  <text x="266" y="303" text-anchor="middle" font-size="11.2" font-weight="700" fill="#8C5E1A">分段快结（满足见款发货）</text>
+  <text x="266" y="318" text-anchor="middle" font-size="10.3" fill="#52667E">发货结合入仓初检合格分段付款</text>
+
+  <!-- Fund Flow Right: Juhua -> Trader -->
+  <path d="M1120 234 V305 H804" fill="none" stroke="#9A6B26" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrG)"/>
+  <rect x="836" y="286" width="210" height="38" rx="6" fill="#FFFDF8" stroke="#DFC9A0"/>
+  <text x="941" y="303" text-anchor="middle" font-size="11.2" font-weight="700" fill="#8C5E1A">按国企制度验收账期付款</text>
+  <text x="941" y="318" text-anchor="middle" font-size="10.3" fill="#52667E">真实四流凭证闭环 · 经得起审计</text>
+
+  <!-- Bottom Right Badge: Third-party QC Arbitration -->
+  <rect x="836" y="334" width="424" height="38" rx="7" fill="#F4F7FB" stroke="#B8CAE0"/>
+  <text x="1048" y="358" text-anchor="middle" font-size="11.5" font-weight="700" fill="#163A6B">公允争议裁决：超锁定容差 → 调三方封存留样送共同认可的独立第三方机构复检定案</text>
+
+  <!-- Bottom Left Legend -->
+  <rect x="20" y="334" width="340" height="38" rx="7" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <line x1="36" y1="353" x2="72" y2="353" stroke="#0F2C59" stroke-width="2.6"/>
+  <text x="80" y="357" font-size="11.2" fill="#1E293B">实物流与质控链</text>
+  <line x1="185" y1="353" x2="221" y2="353" stroke="#9A6B26" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="229" y="357" font-size="11.2" fill="#7A5012">资金结算与账期转换链</text>
+</svg>

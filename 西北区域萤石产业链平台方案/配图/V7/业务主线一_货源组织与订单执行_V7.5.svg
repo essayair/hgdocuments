@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="146" viewBox="0 0 1000 146" role="img" aria-labelledby="title desc">
+  <title id="title">货源组织、准入核验与订单执行</title>
+  <desc id="desc">官网发布采购需求，供方申报货源。核实可交数量与质量，约定质检与交收规则，成交后在供需工作台逐批跟踪至结算。</desc>
+  <rect width="1000" height="146" fill="#f1f6fb"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+  <g transform="translate(125 0)">
+    <path d="M36 37H211" stroke="#82a9c7" stroke-width="2.5"/>
+    <path d="M206 30L219 37L206 44Z" fill="#5282a8"/>
+    <circle cx="0" cy="37" r="23" fill="#155685"/>
+    <text y="45" font-size="22" font-weight="700" fill="white">01</text>
+    <text y="94" font-size="24" font-weight="700" fill="#0e365d">发布采购需求</text>
+    <text y="126" font-size="19" fill="#385670">官网发布，供方申报</text>
+  </g>
+  <g transform="translate(375 0)">
+    <path d="M36 37H211" stroke="#82a9c7" stroke-width="2.5"/>
+    <path d="M206 30L219 37L206 44Z" fill="#5282a8"/>
+    <circle cx="0" cy="37" r="23" fill="#155685"/>
+    <text y="45" font-size="22" font-weight="700" fill="white">02</text>
+    <text y="94" font-size="24" font-weight="700" fill="#0e365d">核验矿山与选厂</text>
+    <text y="126" font-size="19" fill="#385670">核实可交数量与质量</text>
+  </g>
+  <g transform="translate(625 0)">
+    <path d="M36 37H211" stroke="#82a9c7" stroke-width="2.5"/>
+    <path d="M206 30L219 37L206 44Z" fill="#5282a8"/>
+    <circle cx="0" cy="37" r="23" fill="#155685"/>
+    <text y="45" font-size="22" font-weight="700" fill="white">03</text>
+    <text y="94" font-size="24" font-weight="700" fill="#0e365d">约定质检与交收规则</text>
+    <text y="126" font-size="19" fill="#385670">明确取样与复检办法</text>
+  </g>
+  <g transform="translate(875 0)">
+    <circle cx="0" cy="37" r="23" fill="#0e365d"/>
+    <text y="45" font-size="22" font-weight="700" fill="white">04</text>
+    <text y="94" font-size="24" font-weight="700" fill="#0e365d">成交后执行订单</text>
+    <text y="126" font-size="19" fill="#385670">逐批跟踪备货至结算</text>
+  </g>
+  </g>
+</svg>

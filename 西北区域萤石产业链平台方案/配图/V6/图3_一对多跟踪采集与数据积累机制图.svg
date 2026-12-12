@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" xml:lang="zh-CN">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#163A6B"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="360" fill="#FFFFFF"/>
+
+  <!-- Left Column: Multi-party Front-end Real-time Upload -->
+  <rect x="18" y="16" width="335" height="328" rx="10" fill="#F4F7FB" stroke="#B8CAE0" stroke-width="1.4"/>
+  <rect x="18" y="16" width="335" height="36" rx="10" fill="#163A6B"/>
+  <rect x="18" y="42" width="335" height="10" fill="#163A6B"/>
+  <text x="185.5" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">前端操作前移：多端实时回传（Web/小程序）</text>
+
+  <rect x="34" y="66" width="303" height="80" rx="8" fill="#FFFFFF" stroke="#C9D8EB"/>
+  <text x="48" y="88" font-size="13" font-weight="700" fill="#0F2C59">供应商 / 贸易商端（N 家独立隔离空间）</text>
+  <text x="48" y="109" font-size="11.5" fill="#334155">▪ 实时更新开工负荷、最新可售精粉余量</text>
+  <text x="48" y="128" font-size="11.5" fill="#334155">▪ 逐车录入车号司机、上传出厂磅单与化验值</text>
+
+  <rect x="34" y="158" width="303" height="80" rx="8" fill="#FFFFFF" stroke="#C9D8EB"/>
+  <text x="48" y="180" font-size="13" font-weight="700" fill="#0F2C59">合作监管仓 / 第三方检测机构端</text>
+  <text x="48" y="201" font-size="11.5" fill="#334155">▪ 登记入出库净重、分堆库位与锁定/放行状态</text>
+  <text x="48" y="220" font-size="11.5" fill="#334155">▪ 按样品编号回传一式三份初检及复检报告</text>
+
+  <rect x="34" y="250" width="303" height="78" rx="8" fill="#FFFFFF" stroke="#C9D8EB"/>
+  <text x="48" y="272" font-size="13" font-weight="700" fill="#0F2C59">物流承运商 / 司机端</text>
+  <text x="48" y="293" font-size="11.5" fill="#334155">▪ 确认装卸时窗，接入在途定位轨迹与 ETA</text>
+  <text x="48" y="312" font-size="11.5" fill="#334155">▪ 反馈路况天气异常，提交到厂电子签收</text>
+
+  <!-- Arrow Left -> Center -->
+  <path d="M353 180 H395" fill="none" stroke="#163A6B" stroke-width="2.6" marker-end="url(#arr3)"/>
+
+  <!-- Center Column: Automated System Gatekeeping -->
+  <rect x="400" y="16" width="430" height="328" rx="10" fill="#EDF3FB" stroke="#163A6B" stroke-width="1.6"/>
+  <rect x="400" y="16" width="430" height="36" rx="10" fill="#0F2C59"/>
+  <rect x="400" y="42" width="430" height="10" fill="#0F2C59"/>
+  <text x="615" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#F3D49B">平台系统自动初审、阈值卡控与一码贯通</text>
+
+  <rect x="418" y="64" width="394" height="34" rx="6" fill="#183F78"/>
+  <text x="615" y="86" text-anchor="middle" font-size="12.2" font-weight="700" fill="#FFFFFF">五维一码贯通：合同号 · 货物批次 · 运输车次 · 样品编号 · 仓位</text>
+
+  <rect x="418" y="110" width="394" height="66" rx="7" fill="#FFFFFF" stroke="#B8CAE0"/>
+  <text x="432" y="131" font-size="12.5" font-weight="700" fill="#0F2C59">1. 发运源头自动核验拦截</text>
+  <text x="432" y="151" font-size="11.3" fill="#334155">比对合同锁定验收标准与供方承诺品位区间，单据不全或指标</text>
+  <text x="432" y="167" font-size="11.3" fill="#334155">超限车次当即预警拦截，避免不合格品盲目上路</text>
+
+  <rect x="418" y="186" width="394" height="66" rx="7" fill="#FFFFFF" stroke="#B8CAE0"/>
+  <text x="432" y="207" font-size="12.5" font-weight="700" fill="#0F2C59">2. 在库五项实时增减与在途异常监控</text>
+  <text x="432" y="227" font-size="11.3" fill="#334155">实时计算入库增量、出库减量、可用余量、锁定量与净结存；</text>
+  <text x="432" y="243" font-size="11.3" fill="#334155">自动识别在途长时异常停留、偏航与季节性路况延误</text>
+
+  <rect x="418" y="262" width="394" height="68" rx="7" fill="#FFFFFF" stroke="#B8CAE0"/>
+  <text x="432" y="283" font-size="12.5" font-weight="700" fill="#0F2C59">3. 到厂干吨自动折算与正常/争议分流</text>
+  <text x="432" y="303" font-size="11.3" fill="#334155">自动比对发收净重磅差与化验差：容差内汇入可结算清单；</text>
+  <text x="432" y="319" font-size="11.3" fill="#334155">超容差标红隔离并生成第三方留样复检工单</text>
+
+  <!-- Arrow Center -> Right -->
+  <path d="M830 180 H872" fill="none" stroke="#163A6B" stroke-width="2.6" marker-end="url(#arr3)"/>
+
+  <!-- Right Column: Juhua 1-to-Many & Asset Accumulation -->
+  <rect x="878" y="16" width="384" height="328" rx="10" fill="#FBF8F1" stroke="#C59B4B" stroke-width="1.6"/>
+  <rect x="878" y="16" width="384" height="36" rx="10" fill="#8C5E1A"/>
+  <rect x="878" y="42" width="384" height="10" fill="#8C5E1A"/>
+  <text x="1070" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">巨化后端：1 对多集中跟踪与数据积累</text>
+
+  <rect x="894" y="66" width="352" height="84" rx="8" fill="#FFFFFF" stroke="#DFC9A0"/>
+  <text x="908" y="88" font-size="13" font-weight="700" fill="#7A5012">“一对多”运营人效跃升</text>
+  <text x="908" y="109" font-size="11.5" fill="#334155">▪ 告别电话微信逐家催单，1 名运营同时管控</text>
+  <text x="918" y="126" font-size="11.5" fill="#334155">数十家供方与大批量并发车次，聚焦少数异常</text>
+  <text x="908" y="143" font-size="11.5" font-weight="700" fill="#0F2C59">▪ 贸易规模放大无需同比例线性增加人手</text>
+
+  <rect x="894" y="162" width="352" height="90" rx="8" fill="#FFFFFF" stroke="#DFC9A0"/>
+  <text x="908" y="184" font-size="13" font-weight="700" fill="#0F2C59">五维质量统计 · 沉淀西北萤石活底账</text>
+  <text x="908" y="204" font-size="11.4" fill="#334155">▪ 持续统计初次合格率、品位均值与波动区间、</text>
+  <text x="918" y="221" font-size="11.4" fill="#334155">水分偏差、两端磅差率及复检原因分布</text>
+  <text x="908" y="239" font-size="11.4" fill="#334155">▪ 每车真实成交动态校正矿选产能与信用画像</text>
+
+  <rect x="894" y="264" width="352" height="66" rx="8" fill="#FFFFFF" stroke="#DFC9A0"/>
+  <text x="908" y="285" font-size="12.8" font-weight="700" fill="#0F2C59">模块化持续更新 · 三档对接巨化 ERP</text>
+  <text x="908" y="305" font-size="11.3" fill="#334155">支持轻量工作台直用、人工单号关联，或按单</text>
+  <text x="908" y="321" font-size="11.3" fill="#334155">授权自动交换凭证 / API 接口渐进衔接</text>
+</svg>
