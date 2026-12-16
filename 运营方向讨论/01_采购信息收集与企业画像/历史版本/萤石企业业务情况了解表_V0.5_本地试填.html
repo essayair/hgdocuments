@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; form-action 'none'">
+<title>萤石企业业务情况了解表 · 玉门</title>
+<style>
+:root{--navy:#102f57;--blue:#224f85;--txt:#223951;--gray:#51677e;--line:#d8e1eb;--gold:#845c24;--bg:#f1f5f9}
+*{box-sizing:border-box}body{margin:0;color:var(--txt);font:16px/1.55 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg)}button,input,textarea,select{font:inherit;color:inherit}button,summary,label.pic{cursor:pointer;-webkit-tap-highlight-color:transparent}button,.pic{display:inline-flex;align-items:center;justify-content:center;font-weight:600;gap:6px;padding:9px 14px;border:1px solid var(--line);background:white;color:var(--blue);border-radius:9px;min-height:43px}button.primary,button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}button:disabled{opacity:.52;cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,.pic:focus-within{outline:3px solid #ca944f;outline-offset:2px}
+header{background:var(--navy);color:#fff}.wrap{width:min(100% - 32px,820px);margin:auto}.flex,header .wrap,.toolbar,.bar,.upper,.tools,.ft,.trow{display:flex;align-items:center;justify-content:space-between;gap:10px}header .wrap{padding:16px 0}.brand{display:flex;align-items:center;gap:9px;font-weight:650}.brand svg{width:30px;height:30px}header small{color:#c8d7eb;font-size:14px;font-weight:400}header button{background:#ffffff0b;border-color:#6983a2;color:white;font-size:14px;min-height:38px;padding:6px 12px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,4vw,31px);line-height:1.3;color:var(--navy);letter-spacing:.01em}h2{font-size:19px;color:var(--navy)}h3{font-size:16px;color:var(--navy)}.muted,.help{color:var(--gray);font-size:14px}.top{padding:25px 2px 14px}.top p{margin-top:7px;font-size:15px}.version{color:var(--gold);font-size:14px;white-space:nowrap}.tabs{border-bottom:1px solid #cdd9e5;display:flex;gap:28px;margin-bottom:15px}.tabs button{padding:9px 1px 11px;font-size:17px;border:none;background:none;border-radius:0;color:var(--gray);border-bottom:3px solid transparent}.tabs button.on{color:var(--blue);border-bottom-color:var(--blue)}.tabs span{font-size:13px;font-weight:400}.sheet,.appendix{background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:0 2px 4px #112e5210;margin-bottom:14px}
+section,.inside{padding:21px 24px}section+section,.appendix+.appendix{border-top:1px solid var(--line)}.no{color:var(--gold);font-size:.85em;font-weight:700;margin-right:11px;font-variant-numeric:tabular-nums}.sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:8px}.req{font-size:13px;color:#854815}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin-top:13px}.cell{min-width:0}.whole{grid-column:1/-1}.tt,.ttl{display:block;font-size:15px;margin-bottom:6px;color:#344e68;font-weight:600}input:not([type=file]),textarea{padding:10px 12px;display:block;border:1px solid #c3d0df;border-radius:8px;background:#fff;width:100%;min-width:0;max-width:100%;height:45px;line-height:1.4;appearance:none}input[type=date]{min-inline-size:0;max-inline-size:100%}input::-webkit-date-and-time-value{text-align:left;display:block}textarea{height:72px;resize:vertical}input::placeholder,textarea::placeholder{color:#74879b;font-size:14px}.ch{display:flex;gap:7px;flex-wrap:wrap}.opt{font-size:15px;font-weight:400;min-height:39px;padding:7px 13px;background:#f7f9fc;color:#2c4d6d;border-color:#d5e0eb}
+details summary{font-weight:500;color:var(--blue);font-size:14px;list-style:none;padding-top:13px}summary::-webkit-details-marker{display:none}summary:before{content:'＋';margin-right:6px;font-weight:700}details[open]>summary:before{content:'−'}.appendix summary{padding:18px 21px;font-size:17px;font-weight:bold}.appendix summary:before{float:right}.inside{padding-top:0}.attach{padding:16px 22px}.pic{position:relative;overflow:hidden;flex-shrink:0}.pic input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.files,.list{overflow-wrap:anywhere}.file,.entry{padding:11px 0;border-bottom:1px solid var(--line)}.file,.actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.link,.file button{padding:4px 3px;min-height:32px;font-weight:500;border:none;color:var(--blue);background:none}.file button{font-size:14px}.danger{color:#a33d30!important}.note{color:var(--gray);font-size:14px;margin:10px 0}.notice{padding:10px 15px;border-radius:8px;background:#fff3da;color:#694c25;margin-bottom:14px;font-size:14px}main{padding-bottom:104px}.dock{position:fixed;left:0;right:0;bottom:0;background:#fffffff9;border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom));box-shadow:0 -3px 10px #17385c09;z-index:10}.tools button{min-width:130px}#state{font-size:14px;color:var(--gray);max-width:45%;overflow-wrap:anywhere}.bar{gap:14px}#toast{position:fixed;background:var(--navy);color:white;left:50%;transform:translateX(-50%);bottom:100px;width:max-content;max-width:90vw;padding:11px 18px;border-radius:10px;z-index:15}dialog{color:var(--txt);border:1px solid var(--line);border-radius:15px;width:min(94vw,620px);max-height:86vh;padding:22px}dialog::backdrop{background:#0b244679}dialog textarea{height:39vh;margin:14px 0;background:#f6f9fc;font-size:15px}dialog h3{overflow-wrap:anywhere}.actions button{font-size:14px}.entry .muted{margin:3px 0 10px}.actions{justify-content:flex-start}.right{margin-left:auto}.actions .danger{margin-left:auto}.foot{margin-top:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}.intro{margin:9px 0 14px}.ft{margin-bottom:13px}.close{font-size:15px;padding:4px 10px;min-height:35px}.quiet{color:var(--gray);font-size:13px;margin-top:4px}[hidden]{display:none!important}
+@media(max-width:620px){.wrap{width:calc(100% - 24px)}header .wrap{padding:10px 0}.top{padding:18px 2px 12px}.top p{font-size:14px}.brand{gap:6px}.brand small{font-size:12px}h2{font-size:17px}.no{margin-right:7px}.tabs{gap:22px}section,.inside,.attach{padding:16px}.inside{padding-top:0}.grid{gap:12px 10px}.opt{font-size:14px;padding:7px 10px;min-height:39px}.ch{gap:6px}.tt,.ttl{font-size:14px}.appendix summary{font-size:16px;padding:16px 13px}.attach .flex{flex-wrap:wrap}.tools{gap:8px;flex:1}.tools button{flex:1;min-width:0;font-size:15px;padding:10px 7px}.bar{flex-wrap:wrap;gap:5px}#state{width:100%;max-width:none;font-size:12px}.tools{width:100%;flex-basis:100%}.dock{padding-top:7px}.actions button{font-size:13px;padding:8px}.top small{font-size:12px}dialog{padding:16px}input:not([type=file]),textarea{padding:9px 8px}#toast{bottom:112px}main{padding-bottom:135px}}
+@media(max-width:365px){.brand small,.version{display:none}.opt{padding-inline:8px}.wrap{width:calc(100% - 18px)}section,.inside{padding:13px}.tabs{gap:15px}}
+.multi{font-size:12px;font-weight:400;margin-left:7px;color:var(--gray)}.inside>details>summary{padding:14px 0 6px;font-size:15px;font-weight:550}.inside>details,.sheet section>details{border-top:1px solid #e1e8f0;margin-top:15px}.inside>details[open]>summary,.sheet section>details[open]>summary{color:var(--gold)}.inside>details[open]{padding-bottom:6px}.grid{align-items:end}.quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}.quick button{font-size:14px;padding:5px 9px;min-height:38px}.quick:empty{display:none}#explain,.entry,.file{overflow-wrap:anywhere}button,input,textarea,summary{scroll-margin-bottom:145px}#name{scroll-margin-top:35px}.inside>details>summary{line-height:1.6}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 2 33 11 18 20 3 11Z" fill="#ead0a0"/><path d="M3 14 16.6 22V35L3 26Z" fill="#b3cfea"/><path d="M33 14 19.4 22V35L33 26Z" fill="#719aca"/></svg>和光云链 <small>玉门业务</small></div><button id="records">本机记录</button></div></header>
+<main class="wrap"><div class="top"><div class="upper"><h1>萤石企业业务情况了解表</h1><span class="version">V0.5</span></div><p id="explain">哪家选厂供货稳？哪家最近在找销路？我们想把您平时了解的情况整理成企业画像。以后遇到合适的需求，大家就知道可以找谁、能帮什么忙。</p></div>
+<div class="notice" id="warn" hidden></div><div class="tabs"><button class="on" id="t0">企业情况</button><button id="t1">合作机会 <span>选填</span></button></div>
+<div id="panel0" class="sheet"></div><div class="quick" id="shortcuts" hidden></div><div id="panel1" hidden></div>
+<div class="sheet attach"><div class="flex"><div><h3>手边的资料和语音也很有帮助</h3><div class="muted">走访照片、装车定位截图、化验单或报价都可以。您也可以用微信聊聊，整理的事我们来做。</div></div><label class="pic">＋ 添加资料<input id="uploads" type="file" multiple accept="image/*,audio/*,.pdf,.m4a,.amr"></label></div><div id="files" class="files"></div><p class="quiet">附件存在当前浏览器里。微信文字和导出表格只带文件名，原件可以另发。</p></div>
+<div class="flex"><button class="link" id="next">合作机会（选填） →</button><button class="link" id="fresh">另记一家</button></div>
+<p class="note">记录只存在当前浏览器，不会自动发送。清理浏览器数据可能会删除本机记录和附件。</p></main>
+<div class="dock"><div class="wrap bar"><span aria-live="polite" id="state">新记录 · 还没保存</span><div class="tools"><button id="share">整理微信文字</button><button class="primary" id="save">保存到本机</button></div></div></div>
+<dialog id="pop"><div class="ft"><h2 id="title"></h2><button class="close" id="close">关闭</button></div><div id="body"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), mk=(tag,cls='',txt='')=>{const e=document.createElement(tag);e.className=cls;e.textContent=txt;return e};
+const add=(el,...kids)=>{el.append(...kids);return el},btn=(txt,fn,cls='')=>{let el=mk('button',cls,txt);el.onclick=fn;return el};
+const today=()=>{const t=new Date();return new Date(t-t.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const sections=[];
+// 每个字段单独导出，数字保留原来的单位和口径。
+const text=(key,label,ph='',type='text',wide=false)=>({key,label,ph,type,wide});
+const t=(k,l,p)=>text(k,l,p), n=(k,l,p='大概多少')=>text(k,l,p,'num'),d=(k,l)=>text(k,l,'','date'),a=(k,l,p)=>text(k,l,p,'area',true);
+const choice=(key,label,items,multi=false)=>({key,label,items:items.split('/'),multi,type:'choice',wide:true});
+const ch=choice,m=(k,l,v)=>choice(k,l,v,true);
+const measures='干吨/湿吨/不清楚', provenance='看过单据/对方口述/同行转述/自己估计/待核实';
+const group=(title,items,optionalTitle='',extra=[])=>sections.push({title,items,optionalTitle,extra});
+const when=(f,k,...values)=>({...f,visible:d=>String(d[k]||'').split('、').some(x=>values.includes(x))});
+function more(title,items){
+ const g=sections[sections.length-1];if(!g.more)g.more=[];g.more.push({title,items});g.extra.push(...items)
+}
+group('这家企业做什么？平时和谁联系？',[
+ t('name','企业名称或简称','平时的叫法就行'),t('minearea','企业所在地','市、县或矿区'),
+ m('kind','主要业务','开采萤石/选矿加工/萤石贸易/其他'),when(t('otherBiz','还有什么业务？'),'kind','其他'),
+ ch('role','平时跟谁谈？','老板或股东/厂里业务员/贸易商或中间人/其他/不清楚')
+ ],'联系人的称呼、往来情况和日期',[
+ t('contact','对方怎么称呼？'),t('owner','我方联系人'),d('date','了解日期'),
+ ch('stage','和我们的往来','还没接触/聊过/正在洽谈/合作过/长期合作')]);
+group('平时供什么粉？现在还有多少能卖？',[
+ t('product','常供的产品','品名或规格'),t('origin','实际装车地','县、镇或矿区'),
+ m('supply','扣掉预订的，还有哪些能卖？','有已检现货/有在产的粉/都订走了/不清楚'),
+ when(n('qty','已检现货还能卖多少吨？','大概数量'),'supply','有已检现货'),
+ when(n('later','在产还能卖多少吨？','大概数量'),'supply','有在产的粉'),
+ when(ch('qtyUnit','可售量按什么算？',measures),'supply','有已检现货','有在产的粉')
+ ],'选厂、产量和每月能供的量',[
+ t('factory','实际供货的选厂'),n('typical','常见品位（%）'),n('years','经营了几年？'),t('originMine','主要矿区'),
+ ch('size','这家企业在当地规模怎么样？','较大/中等/较小/不清楚'),
+ ch('mine','原矿从哪里来？','自家矿/外面买/两种都有/不清楚'),
+ n('lines','总共几条生产线？'),n('running','有几条在开？'),
+ n('output','每月实际出粉（吨）'),n('available','固定订单外月可供量（吨）'),
+ ch('longUnit','每月可供量按什么算？',measures),
+ n('locked','已被订走的量（吨）'),t('earliest','最早什么时候发货？')]);
+group('粉的质量稳吗？发往玉门方便吗？',[
+ ch('stability','平时质量怎么样？','一直较稳/偶尔有一批不合要求/经常是同一项不合要求/不清楚'),
+ when(m('quality','哪一项有差距？','品位低/硅高/碳酸钙高/水分高/其他/不清楚'),'stability','偶尔有一批不合要求','经常是同一项不合要求'),
+ m('hurdle','运输上有什么难处？','大车难进厂/到车站缺车/长途车少/长途运费高/没明显困难/不清楚'),
+ when(text('hardPart','具体是哪一段？','比如从选厂到车站，雨天大车进不去','text',true),'hurdle','大车难进厂','到车站缺车','长途车少','长途运费高')
+ ],'矿源变化、发货路线和运费',[
+ m('changed','最近有什么变化？','换过矿源/改过工艺/没变/不清楚'),
+ a('qualityMemo','质量方面还有什么情况？','有化验单的话，附上照片也很方便。'),
+ ch('route','通常怎么运到玉门？','汽车直送/汽车转铁路/其他/不清楚'),
+ t('station','中转站或仓库'),n('travel','全程约几天？'),
+ t('from','这段运费从哪里算？'),t('to','这段运费算到哪里？'),
+ n('fare','这段运费（元／吨）'),d('fareDate','运费询价日期'),
+ ch('fareUnit','这段运费按什么重量算？',measures),
+ ch('included','这段运费在报价里吗？','已包含/另算/不清楚')]);
+group('有什么特点？眼下需要什么？',[
+ ch('approved','进巨化供方名单了吗？','已进/办理中/没进/不清楚'),
+ m('needs','可能需要哪些帮助？','找货源/找销路/配粉/运输/仓储/质检/资金周转/其他'),
+ a('impression','哪件事让您印象比较深？','比如常年给谁供货，最近又在找什么样的合作。')
+ ],'以往供货经历和信息来源',[
+ ch('prev','以前给巨化供过货吗？','供过/没供过/不清楚'),
+ m('source','企业情况从哪儿了解到的？','看过单据/对方口述/现场了解/同行转述/自己判断/待核实')]);
+group('粉的特点、报价和配粉经验',[
+ n('price','每吨报价（元）'),d('quoted','报价日期'),
+ ch('tax','这个价含税吗？','含税/不含税/还没问'),ch('unit','报价按什么重量算？',measures),
+ ch('delivery','这个价算到哪儿？','出厂自提/火车站/玉门仓/买方工厂/其他/不清楚'),
+ t('destination','具体站名、仓库或厂名'),t('seller','谁报的价？'),
+ ch('quoteProof','报价来源',provenance)]);
+more('化验结果、颜色和手感',[
+ t('lot','批号或货物标记'),t('testNo','化验日期或报告编号'),
+ n('grade','这批粉的品位（%）'),n('water','这批粉的水分（%）'),
+ m('report','这批粉有哪些化验资料？','供方报告/买方报告/第三方报告/等结果/只有口述/不清楚'),
+ t('color','粉的颜色'),m('feel','外观和手感（只作参考）','细/粗/结块/同样一桶偏轻/同样一桶偏重')]);
+more('以前配过粉吗？现在愿意一起配吗？',[
+ m('blend','以前和别家的粉配过吗？','自己配过/请人配过/没配过/不清楚'),
+ when(ch('blendResult','配出来的粉达到买方要求了吗？','达标/有时达标/没达标/不清楚'),'blend','自己配过','请人配过'),
+ ch('blendNow','现在厂里能自己配吗？','能/不能/不清楚'),
+ ch('blendWill','愿意和别人一起配吗？','愿意试试/暂不考虑/还没谈/不清楚')]);
+group('平时卖给谁？早收款能让价吗？',[
+ m('buyerKind','主要客户','用料厂/贸易商/其他/不清楚'),
+ t('region','主要销区','省、市或方向'),t('buyer','常合作的买方简称'),
+ ch('cash','平时资金周转怎么样？','比较宽松/正常周转/急着回款买矿/有别的急用/不清楚'),
+ ch('timing','最晚什么时候要收到钱？','需要预付/现款/到货后几天/验收后几天/另有约定/不清楚'),
+ when(n('period','最多能等几天？'),'timing','到货后几天','验收后几天'),
+ when(n('advance','预付比例（%）'),'timing','需要预付'),
+ when(t('start','余款什么时候付清？'),'timing','需要预付'),
+ when(t('deadline','其他收款约定'),'timing','另有约定'),
+ ch('discount','如果早几天付款，价格有商量吗？','对方说可以/价格不变/还没谈/个人估计能谈/不清楚'),
+ ...[n('early','提前多少天？'),n('cut','每吨能少多少（元）'),ch('cutSource','让价条件的依据',provenance)].map(f=>when(f,'discount','对方说可以','个人估计能谈'))]);
+more('以前卖了什么价？多久收到了货款？',[
+ d('saleDate','上次成交日期'),n('sold','上次实际成交价（元／吨）'),
+ t('soldWhere','上次交到哪里？'),n('cashDays','上次几天收到钱？','现款可记为 0'),
+ ch('cashStart','上次回款从哪天算？','发货/到货/验收/其他/不清楚'),
+ ch('saleTax','上次成交价含税吗？','含税/不含税/不清楚'),ch('saleUnit','上次成交价按什么重量算？',measures),
+ m('why','平时选择客户看重什么？','价格好/付款快/长期收货/运费低/其他')]);
+more('这次什么时候需要用钱？',[
+ n('needed','急用的金额（万元）'),t('use','资金用途','如买矿、付运费'),t('payBy','希望哪天收到货款？')]);
+group('平时谁开票、谁收款？额度够吗？',[
+ ch('invoiceType','一般能开什么票？','足额专票/部分专票/普票/暂时开不了/不清楚'),
+ ch('quota','平时每月的开票额度够用吗？','够用/偶尔不够/经常不够/不清楚'),
+ ch('same','卖货、开票、收款是同一家吗？','同一家/不同/不清楚'),
+ when(t('contract','卖货单位'),'same','不同'),when(t('invoice','开票单位'),'same','不同'),when(t('receiver','收款单位'),'same','不同')]);
+more('这次来得及开票吗？',[
+ ch('limit','这次能按时开足吗？','能/额度不够/有其他困难/不清楚'),
+ t('invoiceTime','预计什么时候能开足？')]);
+group('上次差在哪儿？怎么才能再谈？',[
+ m('past','以前的合作情况','还没合作过/按约交货/交晚了/质量有出入/有过纠纷'),
+ m('issue','上次没谈成，主要差在哪儿？','质量/数量/价格/运费/账期/开票/准入/其他/暂时没有'),
+ a('condition','对方的原话','哪一条能改一改，对方就愿意再谈？'),
+ a('opinion','您的看法','您觉得下次找谁，先聊哪件事比较有用？'),
+ m('proof','再谈条件的依据','有单据/对方亲口说过/同行转述/个人估计/还要核实')]);
+more('过去的合作经历和其他情况',[
+ a('case','具体发生过什么事？','当时怎么约定的，后来怎么样了？如果是听说的，也可以注明。'),
+ a('notes','其他想补充的情况',''),d('follow','补充日期')]);
+const columns=sections.flatMap(s=>s.items.concat(s.extra)), analysis=['核对后的企业编号','企业特点与长期需求','同批货是否重复报量','待核实的企业或履约信息','对应买方及采购要求','多批质量表现与化验依据','可交量与交期','折算到厂成本（元／干吨）','收付款相差天数','合作方式及受益方','新增成本与风险','下次先确认哪件事'];
+
+
+let tab=0, active='', dirty=false,data={},files=[],tick,editing=false;
+function ping(s){clearTimeout(tick);$('toast').textContent=s;$('toast').hidden=false;tick=setTimeout(()=>$('toast').hidden=true,2900)}
+function mark(){dirty=true;$('state').textContent='本次改动未保存'}
+function field(f){
+ const box=mk('div','cell'+(f.wide?' whole':'')),lab=mk(f.items?'span':'label','tt',f.label);lab.id='l'+f.key;
+ 
+ if(f.multi)lab.append(mk('small','multi','可多选'));box.append(lab);
+ if(f.items){
+  const grp=mk('div','ch');grp.id=f.key;grp.setAttribute('role','group');grp.setAttribute('aria-labelledby',lab.id);
+  const alone=['没明显困难','不清楚','暂时没有','还没合作过','只有口述','都订走了','没明显差距','没变','没配过'];
+  let items=String(data[f.key]||'').split('、').filter(Boolean);
+  const draw=()=>[...grp.children].forEach(b=>b.setAttribute('aria-pressed',String(items.includes(b.textContent))));
+  for(const val of f.items)grp.append(btn(val,()=>{
+   if(items.includes(val)) items=items.filter(x=>x!==val);
+   else {if(!f.multi||alone.includes(val))items=[];else items=items.filter(x=>!alone.includes(x));
+    if(f.key==='feel'&&['细','粗'].includes(val))items=items.filter(x=>!['细','粗'].includes(x));
+    if(f.key==='feel'&&val.includes('一桶'))items=items.filter(x=>!x.includes('一桶'));
+    items.push(val)}
+   data[f.key]=items.join('、');draw();reveal();mark()
+  },'opt'));
+  draw();box.append(grp)
+ }else{
+  const input=mk(f.type==='area'?'textarea':'input');lab.htmlFor=f.key;input.id=f.key;
+  if(f.type==='date')input.type='date';
+  if(f.type==='num')input.inputMode='decimal';
+  if(f.key==='name')input.required=true;
+  input.placeholder=f.ph||'';input.value=data[f.key]||'';input.autocomplete='off';
+  input.oninput=()=>{data[f.key]=input.value;mark()};box.append(input)
+ }
+ return box
+}
+const visible=(f,d)=>!f.visible||f.visible(d);
+function reveal(){
+ for(const f of columns)if(f.visible)$(f.key).closest('.cell').hidden=!visible(f,data)
+}
+function shortcuts(x){
+ const q=$('shortcuts');q.hidden=!x;q.replaceChildren();if(!x)return;
+ const needs=(data.needs||'').split('、');
+ const jump=(title,index,inside=-1)=>q.append(btn(title,()=>{
+   const panel=$('panel1').children[index];panel.open=true;let part=panel;
+   if(inside>=0){part=panel.querySelectorAll('details')[inside];part.open=true}
+   part.scrollIntoView({block:'start'})
+ }));
+ if(needs.includes('配粉'))jump('聊聊配粉',0,1);
+ if(needs.includes('质检'))jump('看看化验情况',0,0);
+ if(needs.includes('资金周转'))jump('聊聊回款',1);
+ if(needs.includes('找销路'))jump('了解以往成交',1,0);
+ if(needs.includes('找货源'))jump('了解货品和报价',0);
+ if(needs.includes('运输')||needs.includes('仓储'))q.append(btn('发货路线和运费',()=>{choose(0);let p=$('panel0').children[2].querySelector('details');p.open=true;p.scrollIntoView()}));
+ if(q.childElementCount){jump('还能怎么谈',3)}
+ if(q.childElementCount)q.prepend(mk('span','muted','相关话题'))
+}
+function build(){
+ $('panel0').replaceChildren();$('panel1').replaceChildren();
+ sections.forEach((s,i)=>{
+  let el=mk(i<4?'section':'details',i<4?'':'appendix');
+  let heading=add(mk(i<4?'h2':'summary'),mk('span','no','0'+(i+1)),document.createTextNode(s.title));
+  el.append(heading);let area=i<4?el:mk('div','inside');
+  area.append(add(mk('div','grid'),...s.items.map(field)));
+  if(i<4&&s.extra.length){
+   const more=add(mk('details'),mk('summary','',s.optionalTitle),add(mk('div','grid'),...s.extra.map(field)));
+   more.open=s.extra.some(f=>data[f.key]&&(f.key!=='date'||data[f.key]!==today()));area.append(more)
+  }
+  for(const sub of s.more||[]){
+    const extra=add(mk('details'),mk('summary','',sub.title),add(mk('div','grid'),...sub.items.map(field)));
+    extra.open=sub.items.some(f=>data[f.key]);area.append(extra)
+  }
+  if(el!==area){el.append(area);if(s.items.concat(s.extra).some(f=>data[f.key]))el.open=true}
+  $('panel'+(i<4?0:1)).append(el)
+ });reveal();renderFiles()
+}
+function choose(x){
+ tab=x;shortcuts(x);for(let i=0;i<=1;i++){$('panel'+i).hidden=i!==x;$('t'+i).classList.toggle('on',i===x);$('t'+i).setAttribute('aria-current',i===x?'page':'false')}
+ $('explain').textContent=x?'对方更在意价格、回款时间，还是交货条件？有时，一句原话就能帮我们找到继续谈的机会。':'哪家选厂供货稳？哪家最近在找销路？我们想把您平时了解的情况整理成企业画像。以后遇到合适的需求，大家就知道可以找谁、能帮什么忙。';
+ $('next').textContent=x?'← 企业情况':'合作机会（选填） →';
+ if(x){const who=(data.name||'').trim();if(who)$('explain').textContent=who+'　'+$('explain').textContent}
+ window.scrollTo(0,0)
+}
+function download(blob,name){const link=mk('a'),u=URL.createObjectURL(blob);link.href=u;link.download=name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(u),45000)}
+function renderFiles(){
+ $('files').replaceChildren();
+ files.forEach((f,i)=>{const line=mk('div','file');add(line,mk('span','muted',f.name),btn('另存',()=>download(f,f.name),'link'),btn('移除',()=>{files.splice(i,1);mark();renderFiles()},'link danger'));$('files').append(line)})
+}
+$('uploads').onchange=e=>{if(e.target.files.length){files.push(...e.target.files);mark();renderFiles()}e.target.value=''};
+const database=new Promise((resolve,reject)=>{let r=indexedDB.open('YumenFluorite05',1);r.onupgradeneeded=()=>r.result.createObjectStore('notes',{keyPath:'id'});r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(new Error('blocked'))});
+function warning(){ $('warn').hidden=false;$('warn').textContent='本机保存不可用或存储已满。您还可以复制微信文字，原始附件仍在原来的位置。'}
+async function transact(method,param){
+ const db=await database;
+ return new Promise((ok,fail)=>{const tr=db.transaction('notes',method==='getAll'?'readonly':'readwrite'),st=tr.objectStore('notes'),req=st[method](param);tr.oncomplete=()=>ok(req.result);tr.onerror=tr.onabort=()=>fail(tr.error)})
+}
+const contents=async()=>{const all=(await transact('getAll',undefined)).sort((a,b)=>b.updated-a.updated);$('records').textContent='本机记录 '+all.length;return all};
+function verify(){
+ if(!(data.name||'').trim()){choose(0);$('name').focus();ping('怎么称呼这家企业？有个简称就方便保存了。');return false}
+ return true
+}
+const id=()=>Array.from(crypto.getRandomValues(new Uint8Array(12)),v=>v.toString(16).padStart(2,'0')).join('');
+async function save(){
+ if(editing||!verify())return;editing=true;$('save').disabled=true;let key=active||id();
+ try{
+  const copy={...Object.fromEntries(columns.filter(f=>visible(f,data)&&data[f.key]).map(f=>[f.key,data[f.key]])),name:data.name.trim()},stamp=JSON.stringify(data),snap=files.slice();
+  await transact('put',{id:key,data:copy,files:snap,updated:Date.now()});
+  active=key;$('warn').hidden=true;
+  if(stamp===JSON.stringify(data)&&snap.length===files.length&&snap.every((f,i)=>f===files[i])){dirty=false;$('state').textContent='已保存到本机 · 可随时补充'}
+  ping('本机已保存，可在“本机记录”里继续填');await contents()
+ }catch(e){warning();ping('还没能保存，您可以复制文字留底')}
+ finally{editing=false;$('save').disabled=false}
+}
+const leave=()=>!dirty||confirm('当前改动还没保存。要放弃这些改动吗？');
+function show(title){$('title').textContent=title;$('body').replaceChildren();if(!$('pop').open)$('pop').showModal();$('pop').scrollTop=0;return $('body')}
+function openNote(row,mode){
+ if(editing||!leave())return;
+ const current=row&&row.data||{};
+ data={date:today()};files=[];active='';dirty=false;
+ if(mode==='edit'){data={...current};files=row.files.slice();active=row.id}
+ if(mode==='newPrice'){
+  for(const k of ['name','kind','role','contact','owner','minearea','factory','origin','mine','originMine','product','typical','otherBiz','impression','buyerKind','buyer','region','years','size'])if(current[k])data[k]=current[k];
+  data.quoted=today();dirty=true;
+ }
+ $('pop').close();build();choose(mode==='newPrice'?1:0);
+ $('state').textContent=mode==='newPrice'?'新报价 · 企业概况已带入，装车地可以修改':active?'已打开本机记录 · 继续补充':'新记录 · 还没保存';
+ if(mode==='newPrice')$('panel1').children[0].open=true
+}
+function generate(){
+ if(!verify())return;const out=['萤石企业情况　'+data.name.trim()];
+ for(const s of sections){
+  const filled=[...s.items,...s.extra].filter(f=>f.key!=='name'&&visible(f,data)&&String(data[f.key]||'').trim());
+  if(filled.length)out.push('',...filled.map(f=>f.label.replace(/[？]$/,'')+'　'+data[f.key].trim()))
+ }
+ if(files.length)out.push('','另附资料　'+files.map(f=>f.name).join('、'));
+ const panel=show('微信文字预览'),area=mk('textarea');area.value=out.join('\n');area.setAttribute('aria-label','微信文字，可修改');area.readOnly=false;
+ const copy=btn('复制文字',async()=>{try{await navigator.clipboard.writeText(area.value);copy.textContent='已复制'}catch{area.select();if(document.execCommand('copy'))copy.textContent='已复制';else copy.textContent='可长按复制'}},'primary');
+ add(panel,mk('p','muted','这里的文字可以修改，不影响原表。附件原件可以单独分享。'),area,add(mk('div','actions'),copy,btn('保存为文本',()=>download(new Blob([area.value],{type:'text/plain;charset=utf-8'}),'萤石业务记录.txt'))))
+}
+function csv(all){
+ const esc=v=>{let s=String(v??'');if(/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+ const rows=[['记录编号','保存时间（本地）',...columns.map(f=>f.label),'附件名（另传）',...analysis]];
+ for(const r of all)rows.push([r.id,new Date(r.updated).toLocaleString('zh-CN',{hour12:false}),...columns.map(f=>r.data[f.key]||''),r.files.map(f=>f.name).join('、'),...analysis.map(()=>'')]);
+ download(new Blob(['\uFEFF'+rows.map(row=>row.map(esc).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),'玉门萤石企业记录_'+today()+'.csv')
+}
+async function list(){
+ try{
+ let all=await contents();const el=show('本机记录');
+ add(el,mk('p','muted','企业情况可以随时补充。有新报价时可以另存一条，保留以往记录。这里只显示 V0.5 在当前浏览器保存的资料。'));
+ const controls=add(mk('div','foot'),btn('另记一家',()=>openNote(null,'new'),'primary'));
+ if(all.length)controls.append(btn('导出全部 CSV',()=>csv(all)));el.append(controls);
+ if(!all.length)el.append(mk('p','note','保存过的企业资料会显示在这里。'));
+ if(all.length)el.append(mk('p','quiet','每条记录一行，导出表尾留有分析栏。附件只导出文件名。'));
+ for(const row of all){
+  const a=row.data,entry=mk('div','entry');
+  const more=[a.date,a.lot,a.factory,a.origin,a.price&&((a.quoted&&a.quoted!==a.date?a.quoted+' ':'')+a.price+'元／吨'),a.stage,row.files.length&&row.files.length+'份附件'].filter(Boolean).join('　');
+  const remove=btn('删除',async()=>{if(!confirm('删除本机这条记录和附件？此操作无法撤销。'))return;
+  try{await transact('delete',row.id);if(active===row.id){active='';dirty=true;$('state').textContent='本机记录已删除 · 表内内容尚未保存'}await list()}catch{warning()}},'danger link');
+  const edit=btn('继续补充',()=>openNote(row,'edit'));
+  add(entry,mk('h3','',a.name),mk('p','muted',more),add(mk('div','actions'),edit,btn('同一家新报价',()=>openNote(row,'newPrice')),remove));el.append(entry)
+ }
+ }catch{warning();ping('本机记录暂时不可用')}
+}
+$('close').onclick=()=>$('pop').close();$('save').onclick=save;$('records').onclick=list;$('share').onclick=generate;$('t0').onclick=()=>choose(0);$('t1').onclick=()=>choose(1);$('next').onclick=()=>choose(1-tab);$('fresh').onclick=()=>openNote(null,'new');
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+openNote(null,'new');contents().catch(warning)
+</script></body></html>
